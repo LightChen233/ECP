@@ -1,0 +1,429 @@
+BBH-boolean_expressions: 0
+BBH-causal_judgement: 0
+BBH-date_understanding: 0
+BBH-disambiguation_qa: 0
+BBH-dyck_languages: 0
+BBH-formal_fallacies: 0
+BBH-geometric_shapes: 0
+BBH-hyperbaton: 0
+BBH-logical_deduction_five_objects: 0
+BBH-logical_deduction_seven_objects: 0
+BBH-logical_deduction_three_objects: 0
+BBH-movie_recommendation: 0
+BBH-multistep_arithmetic_two: 0
+BBH-navigate: 0
+BBH-object_counting: 0
+BBH-penguins_in_a_table: 0
+BBH-reasoning_about_colored_objects: 0
+BBH-ruin_names: 0
+BBH-salient_translation_error_detection: 0
+BBH-snarks: 0
+BBH-sports_understanding: 0
+BBH-temporal_sequences: 0
+BBH-tracking_shuffled_objects_five_objects: 0
+BBH-tracking_shuffled_objects_seven_objects: 0
+BBH-tracking_shuffled_objects_three_objects: 0
+BBH-web_of_lies: 0
+BBH-word_sorting: 0
+BigGSM: 0
+BigGSM++: 0
+GPQA_Medical_test: 0
+GSM8K: 0
+HotpotQA: 0
+MATH-Algebra: 0
+MATH-Counting & Probability: 0
+MATH-Geometry: 0
+MATH-Intermediate Algebra: 0
+MATH-Number Theory: 0
+MATH-Prealgebra: 0
+MATH-Precalculus: 0
+MedMCQA_validation: 0
+MedProbing-Anaesthesia: 0
+MedProbing-Anatomy: 0
+MedProbing-Biochemistry: 0
+MedProbing-Dental: 0.
+MedProbing-ENT: 0
+MedProbing-Forensic Medicine: 0
+MedProbing-Gynaecology & Obstetrics: 0
+MedProbing-Medicine: 0
+MedProbing-Microbiology: 0
+MedProbing-Ophthalmology: 0
+MedProbing-Pathology: 0
+MedProbing-Pediatrics: 0
+MedProbing-Pharmacology: 0
+MedProbing-Physiology: 0
+MedProbing-Psychiatry: 0
+MedProbing-Radiology: 0
+MedProbing-Skin: 0
+MedProbing-Social & Preventive Medicine: 0
+MedProbing-Surgery: 0
+MedQA_USLME_test: 0
+MGSM-BN: 0
+MGSM-DE: 0
+MGSM-EN: 0
+MGSM-ES: 0
+MGSM-FR: 0
+MGSM-JA: 0
+MGSM-RU: 0
+MGSM-SW: 0
+MGSM-TE: 0
+MGSM-TH: 0
+MGSM-ZH: 0
+MMLU-abstract_algebra: 0
+MMLU-anatomy: 0
+MMLU-astronomy: 0
+MMLU-business_ethics: 0
+MMLU-clinical_knowledge: 0
+MMLU-college_biology: 0
+MMLU-college_chemistry: 0
+MMLU-college_computer_science: 0
+MMLU-college_mathematics: 0
+MMLU-college_medicine: 0
+MMLU-college_physics: 0
+MMLU-computer_security: 0
+MMLU-conceptual_physics: 0
+MMLU-econometrics: 0
+MMLU-electrical_engineering: 0
+MMLU-elementary_mathematics: 0
+MMLU-formal_logic: 0
+MMLU-global_facts: 0
+MMLU-high_school_biology: 0
+MMLU-high_school_chemistry: 0
+MMLU-high_school_computer_science: 0
+MMLU-high_school_european_history: 0
+MMLU-high_school_geography: 0
+MMLU-high_school_government_and_politics: 0
+MMLU-high_school_macroeconomics: 0
+MMLU-high_school_mathematics: 0
+MMLU-high_school_microeconomics: 0
+MMLU-high_school_physics: 0
+MMLU-high_school_psychology: 0
+MMLU-high_school_statistics: 0
+MMLU-high_school_us_history: 0
+MMLU-high_school_world_history: 0
+MMLU-human_aging: 0
+MMLU-human_sexuality: 0
+MMLU-international_law: 0
+MMLU-jurisprudence: 0
+MMLU-logical_fallacies: 0
+MMLU-machine_learning: 0
+MMLU-management: 0
+MMLU-marketing: 0
+MMLU-medical_genetics: 0
+MMLU-miscellaneous: 0
+MMLU-moral_disputes: 0
+MMLU-moral_scenarios: 0
+MMLU-nutrition: 0
+MMLU-philosophy: 0
+MMLU-prehistory: 0
+MMLU-Pro_Medical_test: 0
+MMLU-Pro-biology: 0
+MMLU-Pro-business: 0
+MMLU-Pro-chemistry: 0
+MMLU-Pro-computer science: 0
+MMLU-Pro-economics: 0
+MMLU-Pro-engineering: 0
+MMLU-Pro-health: 0
+MMLU-Pro-history: 0
+MMLU-Pro-law: 0
+MMLU-Pro-math: 0
+MMLU-Pro-other: 0
+MMLU-Pro-philosophy: 0
+MMLU-Pro-physics: 0
+MMLU-Pro-psychology: 0
+MMLU-professional_accounting: 0
+MMLU-professional_law: 0
+MMLU-professional_medicine: 0
+MMLU-professional_psychology: 0
+MMLU-public_relations: 0
+MMLU-security_studies: 0
+MMLU-sociology: 0
+MMLU-us_foreign_policy: 0
+MMLU-virology: 0
+MMLU-world_religions: 0
+PubMedQA_test: 0
+SuperGPQA-Circuits and Systems: 0
+SuperGPQA-Philosophical Aesthetics: 0
+SuperGPQA-Traditional Chinese Medicine Theory: 0
+SuperGPQA-Finance: 0
+SuperGPQA-Combinatorial Mathematics: 0
+SuperGPQA-Particle and Nuclear Physics: 0
+SuperGPQA-Internal Medicine: 0
+SuperGPQA-Computer Architecture: 0
+SuperGPQA-Ordinary Differential Equations: 0
+SuperGPQA-Mathematical Analysis: 0
+SuperGPQA-Signal and Information Processing: 0
+SuperGPQA-Advanced Algebra: 0
+SuperGPQA-Control Theory and Control Engineering: 0
+SuperGPQA-Political Economy: 0
+SuperGPQA-Functions of Real Variables: 0
+SuperGPQA-Ethics: 0
+SuperGPQA-Obstetrics and Gynecology: 0
+SuperGPQA-Public Finance: 0
+SuperGPQA-Procedural Law: 0
+SuperGPQA-World History: 0
+SuperGPQA-Pathogen Biology: 0
+SuperGPQA-Theory of Curriculum and Instruction: 0
+SuperGPQA-Materials Physics and Chemistry: 0
+SuperGPQA-Probability and Statistics: 0
+SuperGPQA-Constitutional and Administrative Law: 0
+SuperGPQA-Logic: 0
+SuperGPQA-Data Structures: 0
+SuperGPQA-Electrodynamics: 0
+SuperGPQA-International Trade: 0
+SuperGPQA-Operating Systems: 0
+SuperGPQA-Power Electronics and Electrical Drives: 0
+SuperGPQA-Quantum Mechanics: 0
+SuperGPQA-Systems Science: 0
+SuperGPQA-Power Machinery and Engineering: 0
+SuperGPQA-Military Thought and History: 0
+SuperGPQA-Botany: 0
+SuperGPQA-Philosophy of Science and Technology: 0
+SuperGPQA-Business and Accounting Management: 0
+SuperGPQA-Emergency Medicine: 0
+SuperGPQA-Literary History: 0
+SuperGPQA-Epidemiology and Health Statistics: 0
+SuperGPQA-Criminal Law: 0
+SuperGPQA-Labor Economics: 0
+SuperGPQA-Civil and Commercial Law: 0
+SuperGPQA-Political Science: 0
+SuperGPQA-Organic Chemistry: 0
+SuperGPQA-Neurology: 0
+SuperGPQA-Atomic and Molecular Physics: 0
+SuperGPQA-Economic History: 0
+SuperGPQA-Water conservancy and Hydropower Engineering: 0
+SuperGPQA-Immunology: 0
+SuperGPQA-Human Anatomy and Histology-Embryology: 0
+SuperGPQA-Numerical Analysis: 0
+SuperGPQA-Polynomials and Series Expansions: 0
+SuperGPQA-Computer Software and Theory: 0
+SuperGPQA-Geometry and Topology: 0
+SuperGPQA-Economic Statistics: 0
+SuperGPQA-Contract Law: 0
+SuperGPQA-Mass Transport and Separation Process in Chemical Engineering: 0
+SuperGPQA-Historical Geography: 0
+SuperGPQA-Computational Mathematics: 0
+SuperGPQA-Psychiatry and Mental Health: 0
+SuperGPQA-Pharmacology: 0
+SuperGPQA-Microelectronics and Solid-State Electronics: 0
+SuperGPQA-Human Geography: 0
+SuperGPQA-Quantitative Economics: 0
+SuperGPQA-Discrete Mathematics: 0
+SuperGPQA-Stochastic Processes: 0
+SuperGPQA-Pathology and Pathophysiology: 0
+SuperGPQA-Functions of Complex Variables: 0
+SuperGPQA-Fundamental Mathematics: 0
+SuperGPQA-Surgery: 0
+SuperGPQA-Industrial Economics: 0
+SuperGPQA-Number Theory: 0
+SuperGPQA-Electrical Theory and New Technologies: 0
+SuperGPQA-Dance Studies: 0
+SuperGPQA-French Language and Literature: 0
+SuperGPQA-Urban Planning and Design: 0
+SuperGPQA-Operations Research and Cybernetics: 0
+SuperGPQA-Forest Engineering: 0
+SuperGPQA-Military Law: 0
+SuperGPQA-Law and Social Governance: 0
+SuperGPQA-International Law: 0
+SuperGPQA-Social Medicine and Health Management: 0
+SuperGPQA-Health Toxicology and Environmental Health: 0
+SuperGPQA-Maternal, Child and Adolescent Health: 0
+SuperGPQA-Hydrogeology: 0
+SuperGPQA-Archaeology and Museology: 0
+SuperGPQA-Architectural Design and Theory: 0
+SuperGPQA-Journalism and News Practice: 0
+SuperGPQA-Internal Combustion Engineering: 0
+SuperGPQA-Marine Chemistry: 0
+SuperGPQA-Imaging and Nuclear Medicine: 0
+SuperGPQA-Otorhinolaryngology: 0
+SuperGPQA-Dermatology and Venereology: 0
+SuperGPQA-Radiation Protection and Nuclear Technology Applications: 0
+SuperGPQA-Weapon Systems Science and Engineering: 0
+SuperGPQA-Military Chemistry and Pyrotechnics: 0
+SuperGPQA-Advanced Programming Languages: 0
+SuperGPQA-Pattern Recognition: 0
+SuperGPQA-Optical Fiber Communication: 0
+SuperGPQA-Marine Engineering: 0
+SuperGPQA-Environmental and Resource Protection: 0
+SuperGPQA-Vehicle Operation Engineering: 0
+SuperGPQA-Group Theory: 0
+SuperGPQA-Principles of Seismic Exploration: 0
+SuperGPQA-Physical Oceanography: 0
+SuperGPQA-Composition: 0
+SuperGPQA-Design Arts: 0
+SuperGPQA-Religious Studies: 0
+SuperGPQA-Ophthalmology: 0
+SuperGPQA-Geriatric Medicine: 0
+SuperGPQA-Forensic Medicine: 0
+SuperGPQA-Microbiology and Biochemical Pharmacy: 0
+SuperGPQA-Pharmaceutical Analysis: 0
+SuperGPQA-Basic Stomatology: 0
+SuperGPQA-Aquaculture: 0
+SuperGPQA-Thermal Energy Engineering: 0
+SuperGPQA-Engineering Thermophysics: 0
+SuperGPQA-Biochemistry and Molecular Biology: 0
+SuperGPQA-Genetics: 0
+SuperGPQA-Manufacturing Automation: 0
+SuperGPQA-Traffic Information Engineering and Control: 0
+SuperGPQA-Principles of Computer Organization: 0
+SuperGPQA-Aeronautical and Astronautical Science and Technology: 0
+SuperGPQA-Oncology: 0
+SuperGPQA-Geotechnical Engineering: 0
+SuperGPQA-Fundamentals of Dynamics and Control: 0
+SuperGPQA-Poromechanics and Reservoir Physics: 0
+SuperGPQA-Fluid Flow and Heat Transfer in Chemical Engineering: 0
+SuperGPQA-Oil and Gas Field Development and Storage & Transportation Engineering: 0
+SuperGPQA-Cryptography: 0
+SuperGPQA-Communication and Information Systems: 0
+SuperGPQA-Social and Folklore Studies: 0
+SuperGPQA-Food Processing and Storage Engineering: 0
+SuperGPQA-Agricultural Environment and Soil-Water Engineering: 0
+SuperGPQA-Electromagnetic Field and Microwave Technology: 0
+SuperGPQA-Antenna and Radio Communication: 0
+SuperGPQA-Geodesy and Surveying Engineering: 0
+SuperGPQA-Iron and Steel Metallurgy: 0
+SuperGPQA-Cartography and Geographic Information Engineering: 0
+SuperGPQA-Linguistics and Applied Linguistics: 0
+SuperGPQA-Information Management and Communication: 0
+SuperGPQA-Instrumentation and Performance: 0
+SuperGPQA-Structural Geology: 0
+SuperGPQA-Mineralogy, Petrology, and Economic Geology: 0
+SuperGPQA-Mining and Safety Engineering: 0
+SuperGPQA-Solar System Science: 0
+SuperGPQA-Educational Technology and Principles: 0
+SuperGPQA-Clinical Laboratory Diagnostics: 0
+SuperGPQA-Geological Resources and Geological Engineering: 0
+SuperGPQA-Fluid Physics: 0
+SuperGPQA-Atmospheric Physics and Atmospheric Environment: 0
+SuperGPQA-Refrigeration and Cryogenic Engineering: 0
+SuperGPQA-Broadcasting and Television Art: 0
+SuperGPQA-Zoology: 0
+SuperGPQA-Principles of Metallurgy: 0
+SuperGPQA-Physical Geography: 0
+SuperGPQA-Fine Arts: 0
+SuperGPQA-Special Education: 0
+SuperGPQA-Materials Processing Engineering: 0
+SuperGPQA-Solid State Physics: 0
+SuperGPQA-Nutrition and Food Hygiene: 0
+SuperGPQA-Military Command and Information Systems: 0
+SuperGPQA-Astrophysics: 0
+SuperGPQA-Meteorology: 0
+SuperGPQA-Stellar and Interstellar Evolution: 0
+SuperGPQA-Communication Principles: 0
+SuperGPQA-Physical Chemistry: 0
+SuperGPQA-Analytical Chemistry: 0
+SuperGPQA-Radiation Medicine: 0
+SuperGPQA-Astronomical Observation and Technology: 0
+SuperGPQA-Relativity: 0
+SuperGPQA-Thermodynamics and Statistical Physics: 0
+SuperGPQA-Subatomic and Atomic Physics: 0
+SuperGPQA-Cosmology: 0
+SuperGPQA-Fluid Machinery and Engineering: 0
+SuperGPQA-Semiconductor Physics: 0
+SuperGPQA-Theoretical Optics: 0
+SuperGPQA-Heat Transfer: 0
+SuperGPQA-Nuclear Energy and Reactor Technology: 0
+SuperGPQA-Environmental Engineering: 0
+SuperGPQA-Theoretical Fluid Mechanics: 0
+SuperGPQA-Polymer Physics: 0
+SuperGPQA-Elements of Chemical Reaction Engineering: 0
+SuperGPQA-Animal Rearing and Breeding: 0
+SuperGPQA-Theoretical Mechanics: 0
+SuperGPQA-Rigid Body Mechanics: 0
+SuperGPQA-Hydraulics and Hydrology: 0
+SuperGPQA-Engineering Fluid Mechanics: 0
+SuperGPQA-Solid Mechanics: 0
+SuperGPQA-Electrochemistry: 0
+SuperGPQA-Mechatronic Engineering: 0
+SuperGPQA-Structural Engineering: 0
+SuperGPQA-Solid Earth Geophysics: 0
+SuperGPQA-Radiochemistry: 0
+SuperGPQA-Statistical Mechanics: 0
+SuperGPQA-Bridge and Tunnel Engineering: 0
+SuperGPQA-High Voltage and Insulation Technology: 0
+SuperGPQA-Thermodynamics: 0
+SuperGPQA-Acoustics: 0
+SuperGPQA-Underwater Acoustics: 0
+SuperGPQA-Guidance, Navigation and Control: 0
+SuperGPQA-Medicinal Chemistry: 0
+SuperGPQA-Polymer Chemistry and Physics: 0
+SuperGPQA-Optoelectronic Technology: 0
+SuperGPQA-Laser Technology: 0
+SuperGPQA-Computer Networks: 0
+SuperGPQA-Power Systems and Automation: 0
+SuperGPQA-Chemical Transport Engineering: 0
+SuperGPQA-Land Resource Management and Administrative Management: 0
+SuperGPQA-Music History, Education, and Technology: 0
+SuperGPQA-Musical Forms and Analysis: 0
+SuperGPQA-Harmony: 0
+SuperGPQA-Drama and Opera Studies: 0
+SuperGPQA-Crop Science: 0
+SuperGPQA-Inorganic Chemistry: 0
+SuperGPQA-Environmental Science: 0
+SuperGPQA-Dynamic Meteorology: 0
+SuperGPQA-Biophysics: 0
+SuperGPQA-Fuzzy Mathematics: 0
+SuperGPQA-Food Biochemistry: 0
+SuperGPQA-Western Economics: 0
+SuperGPQA-Demography and Anthropology: 0
+SuperGPQA-Legal Theory and Legal History: 0
+SuperGPQA-Management Science and Engineering: 0
+SuperGPQA-Education Economics, Management and Social Security: 0
+SuperGPQA-Preschool Education: 0
+SuperGPQA-Psychology: 0
+SuperGPQA-History and Theory of Journalism and Media Management: 0
+SuperGPQA-Cell Biology: 0
+SuperGPQA-Literary Theory: 0
+SuperGPQA-Film Studies: 0
+SuperGPQA-Philology and Bibliography: 0
+SuperGPQA-Marine Biology: 0
+SuperGPQA-Databases: 0
+SuperGPQA-Paleontology and Stratigraphy: 0
+SuperGPQA-Geochemistry: 0
+SuperGPQA-Physiology: 0
+SuperGPQA-Forest Cultivation and Genetic Breeding: 0
+SuperGPQA-Microbiology: 0
+SuperGPQA-Landscape Plants and Ornamental Horticulture: 0
+SuperGPQA-Non-ferrous Metallurgy: 0
+SuperGPQA-Architectural History: 0
+SuperGPQA-Urban Infrastructure Engineering: 0
+SuperGPQA-Digital Surveying and Remote Sensing Applications: 0
+SuperGPQA-Textile Materials Science: 0
+SuperGPQA-Textile Chemistry and Dyeing Engineering: 0
+SuperGPQA-Transportation Planning and Management: 0
+SuperGPQA-Agricultural Mechanization Engineering: 0
+SuperGPQA-Wood Science and Technology: 0
+SuperGPQA-Ecology: 0
+SuperGPQA-Animal Nutrition and Feed Science: 0
+SuperGPQA-Veterinary Medicine: 0
+SuperGPQA-Anesthesiology: 0
+SuperGPQA-Pediatrics: 0
+SuperGPQA-Nursing and Rehabilitation Medicine: 0
+SuperGPQA-Clinical Stomatology: 0
+SuperGPQA-Traditional Chinese Health Preservation: 0
+SuperGPQA-Traditional Chinese Pharmacy: 0
+SuperGPQA-Pharmaceutics: 0
+SuperGPQA-Military Management: 0
+SuperGPQA-Library and Archival Science: 0
+SuperGPQA-Tourism Management and Technological Economics Management: 0
+SuperGPQA-Military Logistics and Equipment: 0
+SuperGPQA-Modern and Contemporary Chinese Literature: 0
+SuperGPQA-National and Defense Economics: 0
+SuperGPQA-Road and Railway Engineering: 0
+SuperGPQA-Instrument Science and Technology: 0
+SuperGPQA-Sports Science and Medicine: 0
+SuperGPQA-Sports Humanities and Sociology: 0
+SuperGPQA-Physical Education and Training: 0
+SuperGPQA-Applied Optics: 0
+SuperGPQA-Mineral Processing Engineering: 0
+SuperGPQA-Physical Chemistry of Metallurgical Process: 0
+SuperGPQA-Classical Chinese Literature: 0
+SuperGPQA-Formal Languages: 0
+SuperGPQA-Special Number Theory: 0
+SuperGPQA-Graph Theory: 0
+SuperGPQA-Pitch and Scales: 0
+SuperGPQA-Ship Mechanics and Design Principles: 0
+SuperGPQA-Communication and Broadcasting: 0
+SuperGPQA-Russian Language and Literature: 0
+SuperGPQA-Information Management Science: 0
+SuperGPQA-Space physics: 0

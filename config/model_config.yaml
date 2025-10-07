@@ -1,0 +1,10 @@
+gemini-1.5-pro: 28.1
+gemini-1.5-flash: 28
+gemini-2.0-flash: 28.5
+claude-3-7-sonnet-20250219: 28.7
+gpt-3.5-turbo: 28
+gpt-4o-mini: 28.5
+gpt-4o: 28.7
+qwen2.5-7B-instruct: 28
+qwen2.5-72B-instruct: 28.7
+deepseek-r1-250120: 30.6

@@ -1,0 +1,1290 @@
+BBH-boolean_expressions:
+  R: 0.6333264394978837
+  interval: 8
+BBH-causal_judgement:
+  R: 1.488611366964959
+  interval: 8
+BBH-date_understanding:
+  R: 1.2688310232540019
+  interval: 8
+BBH-disambiguation_qa:
+  R: 2.196837657473435
+  interval: 8
+BBH-dyck_languages:
+  R: 0.923078503256245
+  interval: 8
+BBH-formal_fallacies:
+  R: 1.0958448030786097
+  interval: 5
+BBH-geometric_shapes:
+  R: 1.8318914593403393
+  interval: 8
+BBH-hyperbaton:
+  R: -0.12195179265922358
+  interval: 8
+BBH-logical_deduction_five_objects:
+  R: 0.9361036026216465
+  interval: 8
+BBH-logical_deduction_seven_objects:
+  R: 0.48144688988267753
+  interval: 8
+BBH-logical_deduction_three_objects:
+  R: 1.1262307291375928
+  interval: 1
+BBH-movie_recommendation:
+  R: 0.4700818682930862
+  interval: 8
+BBH-multistep_arithmetic_two:
+  R: 1.9722123046547548
+  interval: 8
+BBH-navigate:
+  R: 1.0484803892493433
+  interval: 8
+BBH-object_counting:
+  R: 0.6881734692612974
+  interval: 1
+BBH-penguins_in_a_table:
+  R: 1.1320880159391589
+  interval: 8
+BBH-reasoning_about_colored_objects:
+  R: 0.9802314820607356
+  interval: 2
+BBH-ruin_names:
+  R: 1.0984687977486443
+  interval: 8
+BBH-salient_translation_error_detection:
+  R: 1.4562492325026646
+  interval: 8
+BBH-snarks:
+  R: 1.088138269850439
+  interval: 8
+BBH-sports_understanding:
+  R: 1.7408180562703182
+  interval: 8
+BBH-temporal_sequences:
+  R: 0.7460240335732607
+  interval: 8
+BBH-tracking_shuffled_objects_five_objects:
+  R: 1.1221205742720113
+  interval: 8
+BBH-tracking_shuffled_objects_seven_objects:
+  R: 1.206719056775942
+  interval: 8
+BBH-tracking_shuffled_objects_three_objects:
+  R: 1.8476204198107418
+  interval: 8
+BBH-web_of_lies:
+  R: 1.1317712943626932
+  interval: 8
+BBH-word_sorting:
+  R: 5.703198377227322
+  interval: 8
+BigGSM:
+  R: 1.0
+  interval: 6
+BigGSM++:
+  R: 1.519223894169758
+  interval: 1
+GPQA_Medical_test:
+  R: 4.516498935482401
+  interval: 8
+GSM8K:
+  R: 1.0296866294656375
+  interval: 1
+HotpotQA:
+  R: 2.827289160972135
+  interval: 1
+MATH-Algebra:
+  R: 1.57791172668025
+  interval: 1
+MATH-Counting & Probability:
+  R: 2.3029999697739205
+  interval: 1
+MATH-Geometry:
+  R: 2.4598761786959833
+  interval: 1
+MATH-Intermediate Algebra:
+  R: 2.5047207960668394
+  interval: 1
+MATH-Number Theory:
+  R: 1.320616820410878
+  interval: 1
+MATH-Prealgebra:
+  R: 1.5778518690955163
+  interval: 1
+MATH-Precalculus:
+  R: 2.656604346131136
+  interval: 1
+MGSM-BN:
+  R: 3.297628643634503
+  interval: 8
+MGSM-DE:
+  R: 1.8257980208477136
+  interval: 8
+MGSM-EN:
+  R: 1.44024053589773
+  interval: 8
+MGSM-ES:
+  R: 1.5477009136290978
+  interval: 8
+MGSM-FR:
+  R: 1.213431853486449
+  interval: 1
+MGSM-JA:
+  R: 2.1816316944188023
+  interval: 8
+MGSM-RU:
+  R: 1.8138528554815965
+  interval: 8
+MGSM-SW:
+  R: 2.2245666167732865
+  interval: 8
+MGSM-TE:
+  R: 3.775081955869935
+  interval: 8
+MGSM-TH:
+  R: 2.12227879832092
+  interval: 8
+MGSM-ZH:
+  R: 2.186680188819675
+  interval: 8
+MMLU-Pro-biology:
+  R: 1.176418707961594
+  interval: 1
+MMLU-Pro-business:
+  R: 1.5578403328983266
+  interval: 1
+MMLU-Pro-chemistry:
+  R: 1.6910267154626577
+  interval: 1
+MMLU-Pro-computer science:
+  R: 1.7597574474877253
+  interval: 1
+MMLU-Pro-economics:
+  R: 1.526700402516807
+  interval: 1
+MMLU-Pro-engineering:
+  R: 2.6080807718943473
+  interval: 1
+MMLU-Pro-health:
+  R: 1.6337153748433146
+  interval: 1
+MMLU-Pro-history:
+  R: 2.165691701273391
+  interval: 2
+MMLU-Pro-law:
+  R: 2.0083819872521818
+  interval: 8
+MMLU-Pro-math:
+  R: 1.818728886592816
+  interval: 1
+MMLU-Pro-other:
+  R: 1.436988633693821
+  interval: 1
+MMLU-Pro-philosophy:
+  R: 1.8560836349702807
+  interval: 1
+MMLU-Pro-physics:
+  R: 1.8492486921693
+  interval: 1
+MMLU-Pro-psychology:
+  R: 1.3450783899061456
+  interval: 1
+MMLU-Pro_Medical_test:
+  R: 1.0999999999999999
+  interval: 8
+MMLU-abstract_algebra:
+  R: 2.0
+  interval: 8
+MMLU-anatomy:
+  R: 0.8747612794411291
+  interval: 8
+MMLU-astronomy:
+  R: 1.1011487447914954
+  interval: 8
+MMLU-business_ethics:
+  R: 1.7342223294897887
+  interval: 8
+MMLU-clinical_knowledge:
+  R: 1.2997728597832414
+  interval: 8
+MMLU-college_biology:
+  R: 0.7952084179616141
+  interval: 8
+MMLU-college_chemistry:
+  R: 0.0
+  interval: 8
+MMLU-college_computer_science:
+  R: 0.0
+  interval: 8
+MMLU-college_mathematics:
+  R: 0.0
+  interval: 8
+MMLU-college_medicine:
+  R: 1.3577619010554223
+  interval: 8
+MMLU-college_physics:
+  R: 0.0
+  interval: 8
+MMLU-computer_security:
+  R: 1.081153809048585
+  interval: 8
+MMLU-conceptual_physics:
+  R: 1.1922493774575706
+  interval: 8
+MMLU-econometrics:
+  R: 1.191927041233201
+  interval: 8
+MMLU-electrical_engineering:
+  R: 1.2831868021242314
+  interval: 8
+MMLU-elementary_mathematics:
+  R: 1.1473914516667396
+  interval: 8
+MMLU-formal_logic:
+  R: 0.0
+  interval: 8
+MMLU-global_facts:
+  R: 0.0
+  interval: 8
+MMLU-high_school_biology:
+  R: 1.0409822140440583
+  interval: 8
+MMLU-high_school_chemistry:
+  R: 1.0578996869855772
+  interval: 8
+MMLU-high_school_computer_science:
+  R: 0.0
+  interval: 8
+MMLU-high_school_european_history:
+  R: 1.367933318078094
+  interval: 8
+MMLU-high_school_geography:
+  R: 1.0364499150241882
+  interval: 8
+MMLU-high_school_government_and_politics:
+  R: 0.9335645151785635
+  interval: 8
+MMLU-high_school_macroeconomics:
+  R: 1.0194476739467768
+  interval: 8
+MMLU-high_school_mathematics:
+  R: 0.5892812383428633
+  interval: 8
+MMLU-high_school_microeconomics:
+  R: 0.9790871068479289
+  interval: 8
+MMLU-high_school_physics:
+  R: 0.0
+  interval: 8
+MMLU-high_school_psychology:
+  R: 1.3073198162203403
+  interval: 1
+MMLU-high_school_statistics:
+  R: 1.2536464649735906
+  interval: 8
+MMLU-high_school_us_history:
+  R: 1.3077832533210876
+  interval: 8
+MMLU-high_school_world_history:
+  R: 1.2872416956473216
+  interval: 8
+MMLU-human_aging:
+  R: 1.3050902211875663
+  interval: 8
+MMLU-human_sexuality:
+  R: 1.0021056188393187
+  interval: 8
+MMLU-international_law:
+  R: 1.0388256493998647
+  interval: 8
+MMLU-jurisprudence:
+  R: 1.5801214894364597
+  interval: 8
+MMLU-logical_fallacies:
+  R: 1.3966827189532725
+  interval: 8
+MMLU-machine_learning:
+  R: 0.0
+  interval: 8
+MMLU-management:
+  R: 1.2471438688192515
+  interval: 8
+MMLU-marketing:
+  R: 1.2773348613555315
+  interval: 8
+MMLU-medical_genetics:
+  R: 1.0418211627935772
+  interval: 8
+MMLU-miscellaneous:
+  R: 0.8767893936654394
+  interval: 1
+MMLU-moral_disputes:
+  R: 1.250754633424496
+  interval: 8
+MMLU-moral_scenarios:
+  R: 2.505739296306503
+  interval: 8
+MMLU-nutrition:
+  R: 1.1036249637699442
+  interval: 8
+MMLU-philosophy:
+  R: 1.2813089715244594
+  interval: 8
+MMLU-prehistory:
+  R: 1.157667151570581
+  interval: 8
+MMLU-professional_accounting:
+  R: 1.2465350461757279
+  interval: 1
+MMLU-professional_law:
+  R: 2.1993970137850614
+  interval: 1
+MMLU-professional_medicine:
+  R: 1.3852100594838086
+  interval: 1
+MMLU-professional_psychology:
+  R: 1.1410333437147218
+  interval: 1
+MMLU-public_relations:
+  R: 1.0742348858214457
+  interval: 8
+MMLU-security_studies:
+  R: 1.065903578977284
+  interval: 8
+MMLU-sociology:
+  R: 0.934704328118303
+  interval: 8
+MMLU-us_foreign_policy:
+  R: 0.6217082573833299
+  interval: 8
+MMLU-virology:
+  R: 1.8761265501793756
+  interval: 8
+MMLU-world_religions:
+  R: 0.6710365579611868
+  interval: 8
+MedMCQA_validation:
+  R: 4.353114456796917
+  interval: 1
+MedProbing-Anaesthesia:
+  R: 2.3406510794029036
+  interval: 8
+MedProbing-Anatomy:
+  R: 1.0999999999999999
+  interval: 8
+MedProbing-Biochemistry:
+  R: 1.0
+  interval: 8
+MedProbing-Dental:
+  R: 1.457260014774012
+  interval: 8
+MedProbing-ENT:
+  R: 1.179319728561989
+  interval: 8
+MedProbing-Forensic Medicine:
+  R: 1.8663158609708532
+  interval: 8
+MedProbing-Gynaecology & Obstetrics:
+  R: 1.0999999999999999
+  interval: 8
+MedProbing-Medicine:
+  R: 2.0
+  interval: 8
+MedProbing-Microbiology:
+  R: 0.09013428093493264
+  interval: 8
+MedProbing-Ophthalmology:
+  R: 1.5313741637285185
+  interval: 8
+MedProbing-Pathology:
+  R: 1.461299162078179
+  interval: 8
+MedProbing-Pediatrics:
+  R: 1.6838531880593632
+  interval: 8
+MedProbing-Pharmacology:
+  R: 1.15886898145139
+  interval: 8
+MedProbing-Physiology:
+  R: 1.0
+  interval: 8
+MedProbing-Psychiatry:
+  R: 1.9618043999031016
+  interval: 8
+MedProbing-Radiology:
+  R: 1.516528442018124
+  interval: 8
+MedProbing-Skin:
+  R: 1.6396284530297356
+  interval: 8
+MedProbing-Social & Preventive Medicine:
+  R: 1.6586287268886346
+  interval: 8
+MedProbing-Surgery:
+  R: 0.8270376765400395
+  interval: 8
+MedQA_USLME_test:
+  R: 4.75349370900154
+  interval: 1
+PubMedQA_test:
+  R: 1.8164339557993385
+  interval: 1
+SuperGPQA-Acoustics:
+  R: 3.7556691411672474
+  interval: 8
+SuperGPQA-Advanced Algebra:
+  R: 2.8620692797559024
+  interval: 8
+SuperGPQA-Advanced Programming Languages:
+  R: 1.9551055695878476
+  interval: 8
+SuperGPQA-Aeronautical and Astronautical Science and Technology:
+  R: 3.007431438628416
+  interval: 8
+SuperGPQA-Agricultural Environment and Soil-Water Engineering:
+  R: 2.8057434009065494
+  interval: 8
+SuperGPQA-Agricultural Mechanization Engineering:
+  R: 2.0243815208169775
+  interval: 8
+SuperGPQA-Analytical Chemistry:
+  R: 3.1051998956394318
+  interval: 1
+SuperGPQA-Anesthesiology:
+  R: 2.134370508112278
+  interval: 8
+SuperGPQA-Animal Nutrition and Feed Science:
+  R: 2.5754504451737543
+  interval: 8
+SuperGPQA-Animal Rearing and Breeding:
+  R: 3.737138207954695
+  interval: 8
+SuperGPQA-Antenna and Radio Communication:
+  R: 2.5819200110029468
+  interval: 8
+SuperGPQA-Applied Optics:
+  R: 3.4511561908975037
+  interval: 8
+SuperGPQA-Aquaculture:
+  R: 2.9139789141146784
+  interval: 8
+SuperGPQA-Archaeology and Museology:
+  R: 2.142059167008934
+  interval: 8
+SuperGPQA-Architectural Design and Theory:
+  R: 1.4869038368271794
+  interval: 8
+SuperGPQA-Architectural History:
+  R: 1.5921534568244078
+  interval: 8
+SuperGPQA-Astronomical Observation and Technology:
+  R: 2.146995325374157
+  interval: 8
+SuperGPQA-Astrophysics:
+  R: 4.405467391606925
+  interval: 8
+SuperGPQA-Atmospheric Physics and Atmospheric Environment:
+  R: 2.5930403571885994
+  interval: 8
+SuperGPQA-Atomic and Molecular Physics:
+  R: 3.2085081564314435
+  interval: 8
+SuperGPQA-Basic Stomatology:
+  R: 3.4681971079155627
+  interval: 8
+SuperGPQA-Biochemistry and Molecular Biology:
+  R: 2.698125964860936
+  interval: 8
+SuperGPQA-Biophysics:
+  R: 1.6501003780209809
+  interval: 8
+SuperGPQA-Botany:
+  R: 2.9439738626373666
+  interval: 8
+SuperGPQA-Bridge and Tunnel Engineering:
+  R: 2.5871576616407155
+  interval: 8
+SuperGPQA-Broadcasting and Television Art:
+  R: 2.0493015836830604
+  interval: 8
+SuperGPQA-Business and Accounting Management:
+  R: 1.9895963327890522
+  interval: 8
+SuperGPQA-Cartography and Geographic Information Engineering:
+  R: 3.664188067396699
+  interval: 8
+SuperGPQA-Cell Biology:
+  R: 2.8701596343491267
+  interval: 8
+SuperGPQA-Chemical Transport Engineering:
+  R: 3.124995619357277
+  interval: 8
+SuperGPQA-Circuits and Systems:
+  R: 2.739131123329383
+  interval: 8
+SuperGPQA-Civil and Commercial Law:
+  R: 2.868186383786771
+  interval: 8
+SuperGPQA-Classical Chinese Literature:
+  R: 2.781418026377931
+  interval: 8
+SuperGPQA-Clinical Laboratory Diagnostics:
+  R: 2.0306708950559615
+  interval: 8
+SuperGPQA-Clinical Stomatology:
+  R: 2.8334777220118283
+  interval: 8
+SuperGPQA-Combinatorial Mathematics:
+  R: 2.86793591664249
+  interval: 8
+SuperGPQA-Communication Principles:
+  R: 2.8383042813930026
+  interval: 8
+SuperGPQA-Communication and Broadcasting:
+  R: 4.165025289877569
+  interval: 8
+SuperGPQA-Communication and Information Systems:
+  R: 2.898953883619119
+  interval: 8
+SuperGPQA-Composition:
+  R: 2.9545715302996105
+  interval: 8
+SuperGPQA-Computational Mathematics:
+  R: 2.624533767006269
+  interval: 8
+SuperGPQA-Computer Architecture:
+  R: 3.565768993009867
+  interval: 8
+SuperGPQA-Computer Networks:
+  R: 2.5120211677188853
+  interval: 8
+SuperGPQA-Computer Software and Theory:
+  R: 1.9140964156491775
+  interval: 8
+SuperGPQA-Constitutional and Administrative Law:
+  R: 2.716090031596755
+  interval: 8
+SuperGPQA-Contract Law:
+  R: 2.3078477734411114
+  interval: 8
+SuperGPQA-Control Theory and Control Engineering:
+  R: 2.2324781237186855
+  interval: 8
+SuperGPQA-Cosmology:
+  R: 2.9115091919191793
+  interval: 8
+SuperGPQA-Criminal Law:
+  R: 2.3429956778570054
+  interval: 8
+SuperGPQA-Crop Science:
+  R: 2.563972813304605
+  interval: 8
+SuperGPQA-Cryptography:
+  R: 1.5150951964952315
+  interval: 8
+SuperGPQA-Dance Studies:
+  R: 4.075111689404926
+  interval: 8
+SuperGPQA-Data Structures:
+  R: 3.3662333140248073
+  interval: 8
+SuperGPQA-Databases:
+  R: 2.4698834743267395
+  interval: 8
+SuperGPQA-Demography and Anthropology:
+  R: 1.7889967842460908
+  interval: 8
+SuperGPQA-Dermatology and Venereology:
+  R: 2.612589197991723
+  interval: 8
+SuperGPQA-Design Arts:
+  R: 3.682451813751562
+  interval: 8
+SuperGPQA-Digital Surveying and Remote Sensing Applications:
+  R: 2.54860759605998
+  interval: 8
+SuperGPQA-Discrete Mathematics:
+  R: 2.959345920781442
+  interval: 8
+SuperGPQA-Drama and Opera Studies:
+  R: 2.7129520601400294
+  interval: 8
+SuperGPQA-Dynamic Meteorology:
+  R: 0.5
+  interval: 8
+SuperGPQA-Ecology:
+  R: 2.5133870108913086
+  interval: 8
+SuperGPQA-Economic History:
+  R: 1.2465308665349752
+  interval: 8
+SuperGPQA-Economic Statistics:
+  R: 1.7051460397852274
+  interval: 8
+SuperGPQA-Education Economics, Management and Social Security:
+  R: 2.583289485933165
+  interval: 8
+SuperGPQA-Educational Technology and Principles:
+  R: 2.462178135522888
+  interval: 8
+SuperGPQA-Electrical Theory and New Technologies:
+  R: 3.709584248091865
+  interval: 8
+SuperGPQA-Electrochemistry:
+  R: 3.6516124120663056
+  interval: 8
+SuperGPQA-Electrodynamics:
+  R: 3.9270060037215453
+  interval: 1
+SuperGPQA-Electromagnetic Field and Microwave Technology:
+  R: 2.5646754667001206
+  interval: 8
+SuperGPQA-Elements of Chemical Reaction Engineering:
+  R: 2.856792940325584
+  interval: 8
+SuperGPQA-Emergency Medicine:
+  R: 2.80473130563628
+  interval: 8
+SuperGPQA-Engineering Fluid Mechanics:
+  R: 3.234596486582082
+  interval: 8
+SuperGPQA-Engineering Thermophysics:
+  R: 2.627405401383315
+  interval: 8
+SuperGPQA-Environmental Engineering:
+  R: 2.8067770999672366
+  interval: 8
+SuperGPQA-Environmental Science:
+  R: 1.0
+  interval: 8
+SuperGPQA-Environmental and Resource Protection:
+  R: 2.4810020193523648
+  interval: 8
+SuperGPQA-Epidemiology and Health Statistics:
+  R: 2.3321887776838506
+  interval: 8
+SuperGPQA-Ethics:
+  R: 3.508254302152234
+  interval: 8
+SuperGPQA-Film Studies:
+  R: 2.3827380180809206
+  interval: 8
+SuperGPQA-Finance:
+  R: 2.9070972087212796
+  interval: 8
+SuperGPQA-Fine Arts:
+  R: 2.6595773983012383
+  interval: 8
+SuperGPQA-Fluid Flow and Heat Transfer in Chemical Engineering:
+  R: 2.6767117893828565
+  interval: 8
+SuperGPQA-Fluid Machinery and Engineering:
+  R: 2.396107986471632
+  interval: 8
+SuperGPQA-Fluid Physics:
+  R: 3.94836010243466
+  interval: 8
+SuperGPQA-Food Biochemistry:
+  R: 1.6639817436788205
+  interval: 8
+SuperGPQA-Food Processing and Storage Engineering:
+  R: 3.7437265722396798
+  interval: 8
+SuperGPQA-Forensic Medicine:
+  R: 2.0
+  interval: 8
+SuperGPQA-Forest Cultivation and Genetic Breeding:
+  R: 2.3902088668951076
+  interval: 8
+SuperGPQA-Forest Engineering:
+  R: 3.6370728761214868
+  interval: 8
+SuperGPQA-Formal Languages:
+  R: 2.6735609372038414
+  interval: 8
+SuperGPQA-French Language and Literature:
+  R: 2.6483043199074823
+  interval: 8
+SuperGPQA-Functions of Complex Variables:
+  R: 4.379150347156399
+  interval: 8
+SuperGPQA-Functions of Real Variables:
+  R: 4.589471560034612
+  interval: 8
+SuperGPQA-Fundamental Mathematics:
+  R: 3.0294947646750505
+  interval: 8
+SuperGPQA-Fundamentals of Dynamics and Control:
+  R: 4.626686469016684
+  interval: 1
+SuperGPQA-Fuzzy Mathematics:
+  R: 4.614208751290102
+  interval: 8
+SuperGPQA-Genetics:
+  R: 2.691693691563244
+  interval: 8
+SuperGPQA-Geochemistry:
+  R: 2.7965920686483905
+  interval: 8
+SuperGPQA-Geodesy and Surveying Engineering:
+  R: 3.208478249650603
+  interval: 8
+SuperGPQA-Geological Resources and Geological Engineering:
+  R: 2.2637391231072788
+  interval: 8
+SuperGPQA-Geometry and Topology:
+  R: 2.740268434991692
+  interval: 5
+SuperGPQA-Geotechnical Engineering:
+  R: 3.202143263787183
+  interval: 8
+SuperGPQA-Geriatric Medicine:
+  R: 2.431166767854278
+  interval: 8
+SuperGPQA-Graph Theory:
+  R: 1.8564690237805097
+  interval: 8
+SuperGPQA-Group Theory:
+  R: 3.2649718728442356
+  interval: 8
+SuperGPQA-Guidance, Navigation and Control:
+  R: 4.499405853173817
+  interval: 8
+SuperGPQA-Harmony:
+  R: 3.4015828939880217
+  interval: 8
+SuperGPQA-Health Toxicology and Environmental Health:
+  R: 2.476872255738813
+  interval: 8
+SuperGPQA-Heat Transfer:
+  R: 2.616992424250131
+  interval: 8
+SuperGPQA-High Voltage and Insulation Technology:
+  R: 3.18453605717506
+  interval: 8
+SuperGPQA-Historical Geography:
+  R: 3.5279443328394002
+  interval: 8
+SuperGPQA-History and Theory of Journalism and Media Management:
+  R: 3.1287816428726543
+  interval: 8
+SuperGPQA-Human Anatomy and Histology-Embryology:
+  R: 2.3802280344599227
+  interval: 8
+SuperGPQA-Human Geography:
+  R: 1.783219805239493
+  interval: 8
+SuperGPQA-Hydraulics and Hydrology:
+  R: 2.590695200843344
+  interval: 8
+SuperGPQA-Hydrogeology:
+  R: 1.5452245861795912
+  interval: 8
+SuperGPQA-Imaging and Nuclear Medicine:
+  R: 2.693336474347879
+  interval: 8
+SuperGPQA-Immunology:
+  R: 2.7710337438583754
+  interval: 8
+SuperGPQA-Industrial Economics:
+  R: 2.8526154468983607
+  interval: 8
+SuperGPQA-Information Management Science:
+  R: 4.024661775528263
+  interval: 8
+SuperGPQA-Information Management and Communication:
+  R: 1.5987327692061792
+  interval: 8
+SuperGPQA-Inorganic Chemistry:
+  R: 3.159352382976085
+  interval: 8
+SuperGPQA-Instrument Science and Technology:
+  R: 2.9643249589043412
+  interval: 8
+SuperGPQA-Instrumentation and Performance:
+  R: 2.987747440477137
+  interval: 8
+SuperGPQA-Internal Combustion Engineering:
+  R: 1.9926588842317874
+  interval: 8
+SuperGPQA-Internal Medicine:
+  R: 2.8134816979290003
+  interval: 8
+SuperGPQA-International Law:
+  R: 2.6468885867840117
+  interval: 8
+SuperGPQA-International Trade:
+  R: 2.434628857835202
+  interval: 8
+SuperGPQA-Iron and Steel Metallurgy:
+  R: 3.1930192858859074
+  interval: 8
+SuperGPQA-Journalism and News Practice:
+  R: 3.0455292442714033
+  interval: 8
+SuperGPQA-Labor Economics:
+  R: 3.1013968290702785
+  interval: 8
+SuperGPQA-Land Resource Management and Administrative Management:
+  R: 2.713784980356891
+  interval: 8
+SuperGPQA-Landscape Plants and Ornamental Horticulture:
+  R: 2.4099503261837762
+  interval: 8
+SuperGPQA-Laser Technology:
+  R: 2.8437143111441205
+  interval: 8
+SuperGPQA-Law and Social Governance:
+  R: 2.3755698625706048
+  interval: 8
+SuperGPQA-Legal Theory and Legal History:
+  R: 2.0
+  interval: 8
+SuperGPQA-Library and Archival Science:
+  R: 3.242238801320964
+  interval: 8
+SuperGPQA-Linguistics and Applied Linguistics:
+  R: 2.613996617047153
+  interval: 8
+SuperGPQA-Literary History:
+  R: 2.459799554228966
+  interval: 8
+SuperGPQA-Literary Theory:
+  R: 2.1327637896062184
+  interval: 8
+SuperGPQA-Logic:
+  R: 2.935771239130753
+  interval: 8
+SuperGPQA-Management Science and Engineering:
+  R: 2.5351040706635333
+  interval: 8
+SuperGPQA-Manufacturing Automation:
+  R: 2.5246450890010133
+  interval: 8
+SuperGPQA-Marine Biology:
+  R: 1.0
+  interval: 8
+SuperGPQA-Marine Chemistry:
+  R: 1.780182508303079
+  interval: 8
+SuperGPQA-Marine Engineering:
+  R: 3.8471996809298425
+  interval: 8
+SuperGPQA-Mass Transport and Separation Process in Chemical Engineering:
+  R: 2.3992052525163907
+  interval: 8
+SuperGPQA-Materials Physics and Chemistry:
+  R: 2.7672336388028853
+  interval: 8
+SuperGPQA-Materials Processing Engineering:
+  R: 2.4170949619019564
+  interval: 8
+SuperGPQA-Maternal, Child and Adolescent Health:
+  R: 2.1580581245998673
+  interval: 8
+SuperGPQA-Mathematical Analysis:
+  R: 3.910057072244896
+  interval: 2
+SuperGPQA-Mechatronic Engineering:
+  R: 2.370412400281548
+  interval: 8
+SuperGPQA-Medicinal Chemistry:
+  R: 2.5654184486330056
+  interval: 8
+SuperGPQA-Meteorology:
+  R: 2.5974081159878235
+  interval: 8
+SuperGPQA-Microbiology:
+  R: 2.553879770273918
+  interval: 8
+SuperGPQA-Microbiology and Biochemical Pharmacy:
+  R: 2.423657579694601
+  interval: 8
+SuperGPQA-Microelectronics and Solid-State Electronics:
+  R: 2.5229476167267473
+  interval: 8
+SuperGPQA-Military Chemistry and Pyrotechnics:
+  R: 1.773291623310259
+  interval: 8
+SuperGPQA-Military Command and Information Systems:
+  R: 2.174221476408115
+  interval: 8
+SuperGPQA-Military Law:
+  R: 1.0
+  interval: 8
+SuperGPQA-Military Logistics and Equipment:
+  R: 2.4324507773251947
+  interval: 8
+SuperGPQA-Military Management:
+  R: 1.985522305876176
+  interval: 8
+SuperGPQA-Military Thought and History:
+  R: 1.7047672116160688
+  interval: 8
+SuperGPQA-Mineral Processing Engineering:
+  R: 3.127206718314706
+  interval: 8
+SuperGPQA-Mineralogy, Petrology, and Economic Geology:
+  R: 2.4309867416674384
+  interval: 8
+SuperGPQA-Mining and Safety Engineering:
+  R: 3.398629543039085
+  interval: 8
+SuperGPQA-Modern and Contemporary Chinese Literature:
+  R: 2.4511368548298877
+  interval: 8
+SuperGPQA-Music History, Education, and Technology:
+  R: 2.5914826824926465
+  interval: 8
+SuperGPQA-Musical Forms and Analysis:
+  R: 2.7815359875137813
+  interval: 8
+SuperGPQA-National and Defense Economics:
+  R: 0.2114439174650308
+  interval: 8
+SuperGPQA-Neurology:
+  R: 3.1543813116320334
+  interval: 8
+SuperGPQA-Non-ferrous Metallurgy:
+  R: 2.2830317164306964
+  interval: 8
+SuperGPQA-Nuclear Energy and Reactor Technology:
+  R: 1.451403716628575
+  interval: 8
+SuperGPQA-Number Theory:
+  R: 2.396292142006042
+  interval: 8
+SuperGPQA-Numerical Analysis:
+  R: 3.4064250454393363
+  interval: 8
+SuperGPQA-Nursing and Rehabilitation Medicine:
+  R: 2.102350626753766
+  interval: 8
+SuperGPQA-Nutrition and Food Hygiene:
+  R: 2.0999573243619105
+  interval: 8
+SuperGPQA-Obstetrics and Gynecology:
+  R: 3.2459011546730885
+  interval: 8
+SuperGPQA-Oil and Gas Field Development and Storage & Transportation Engineering:
+  R: 3.147254152552111
+  interval: 8
+SuperGPQA-Oncology:
+  R: 2.7724571868329315
+  interval: 8
+SuperGPQA-Operating Systems:
+  R: 2.6751438605019304
+  interval: 8
+SuperGPQA-Operations Research and Cybernetics:
+  R: 3.0724706137630813
+  interval: 8
+SuperGPQA-Ophthalmology:
+  R: 2.2287152913257726
+  interval: 8
+SuperGPQA-Optical Fiber Communication:
+  R: 1.7708992135531196
+  interval: 8
+SuperGPQA-Optoelectronic Technology:
+  R: 3.177052888295893
+  interval: 8
+SuperGPQA-Ordinary Differential Equations:
+  R: 2.9195580763226974
+  interval: 8
+SuperGPQA-Organic Chemistry:
+  R: 2.7862447106635133
+  interval: 8
+SuperGPQA-Otorhinolaryngology:
+  R: 2.4441018265320347
+  interval: 8
+SuperGPQA-Paleontology and Stratigraphy:
+  R: 3.1117079710587823
+  interval: 8
+SuperGPQA-Particle and Nuclear Physics:
+  R: 3.1332591296741157
+  interval: 8
+SuperGPQA-Pathogen Biology:
+  R: 2.1940934228461697
+  interval: 8
+SuperGPQA-Pathology and Pathophysiology:
+  R: 2.901639506990646
+  interval: 8
+SuperGPQA-Pattern Recognition:
+  R: 2.0
+  interval: 8
+SuperGPQA-Pediatrics:
+  R: 2.9600983051611736
+  interval: 8
+SuperGPQA-Pharmaceutical Analysis:
+  R: 1.8906197677066714
+  interval: 8
+SuperGPQA-Pharmaceutics:
+  R: 2.591450063283462
+  interval: 8
+SuperGPQA-Pharmacology:
+  R: 2.5085650718417365
+  interval: 8
+SuperGPQA-Philology and Bibliography:
+  R: 2.1264226978289527
+  interval: 8
+SuperGPQA-Philosophical Aesthetics:
+  R: 2.6638474260690534
+  interval: 8
+SuperGPQA-Philosophy of Science and Technology:
+  R: 2.128900092155092
+  interval: 8
+SuperGPQA-Physical Chemistry:
+  R: 4.035337697602703
+  interval: 1
+SuperGPQA-Physical Chemistry of Metallurgical Process:
+  R: 2.28838110194207
+  interval: 8
+SuperGPQA-Physical Education and Training:
+  R: 3.074354927970005
+  interval: 8
+SuperGPQA-Physical Geography:
+  R: 2.8993112935281653
+  interval: 8
+SuperGPQA-Physical Oceanography:
+  R: 1.9441798761338023
+  interval: 8
+SuperGPQA-Physiology:
+  R: 2.6343721507453286
+  interval: 8
+SuperGPQA-Pitch and Scales:
+  R: 2.8741445950732056
+  interval: 8
+SuperGPQA-Political Economy:
+  R: 4.091031162654363
+  interval: 8
+SuperGPQA-Political Science:
+  R: 2.4940092000785876
+  interval: 8
+SuperGPQA-Polymer Chemistry and Physics:
+  R: 2.9093426653179977
+  interval: 8
+SuperGPQA-Polymer Physics:
+  R: 2.297271570195865
+  interval: 8
+SuperGPQA-Polynomials and Series Expansions:
+  R: 4.187139160913976
+  interval: 8
+SuperGPQA-Poromechanics and Reservoir Physics:
+  R: 2.759339947845015
+  interval: 8
+SuperGPQA-Power Electronics and Electrical Drives:
+  R: 3.1430397459893857
+  interval: 8
+SuperGPQA-Power Machinery and Engineering:
+  R: 3.116880310081284
+  interval: 8
+SuperGPQA-Power Systems and Automation:
+  R: 4.58172011675827
+  interval: 8
+SuperGPQA-Preschool Education:
+  R: 3.030124030422738
+  interval: 8
+SuperGPQA-Principles of Computer Organization:
+  R: 2.5673033527447306
+  interval: 8
+SuperGPQA-Principles of Metallurgy:
+  R: 1.8529325255613063
+  interval: 8
+SuperGPQA-Principles of Seismic Exploration:
+  R: 2.699594526601851
+  interval: 8
+SuperGPQA-Probability and Statistics:
+  R: 2.9551189212484323
+  interval: 8
+SuperGPQA-Procedural Law:
+  R: 2.463250095213846
+  interval: 8
+SuperGPQA-Psychiatry and Mental Health:
+  R: 2.5303755932795995
+  interval: 8
+SuperGPQA-Psychology:
+  R: 3.1858959541019383
+  interval: 8
+SuperGPQA-Public Finance:
+  R: 2.797111780593134
+  interval: 8
+SuperGPQA-Quantitative Economics:
+  R: 3.6581601357728375
+  interval: 8
+SuperGPQA-Quantum Mechanics:
+  R: 3.8201863647070273
+  interval: 8
+SuperGPQA-Radiation Medicine:
+  R: 1.0
+  interval: 8
+SuperGPQA-Radiation Protection and Nuclear Technology Applications:
+  R: 2.866583540781616
+  interval: 8
+SuperGPQA-Radiochemistry:
+  R: 3.706803652554972
+  interval: 8
+SuperGPQA-Refrigeration and Cryogenic Engineering:
+  R: 2.5306420826310916
+  interval: 8
+SuperGPQA-Relativity:
+  R: 3.2787867575875924
+  interval: 8
+SuperGPQA-Religious Studies:
+  R: 1.9277552750426963
+  interval: 8
+SuperGPQA-Rigid Body Mechanics:
+  R: 5.068618377213933
+  interval: 8
+SuperGPQA-Road and Railway Engineering:
+  R: 3.022997983297575
+  interval: 8
+SuperGPQA-Russian Language and Literature:
+  R: 2.9259366218353073
+  interval: 8
+SuperGPQA-Semiconductor Physics:
+  R: 3.270926115261807
+  interval: 8
+SuperGPQA-Ship Mechanics and Design Principles:
+  R: 2.5203820408082693
+  interval: 8
+SuperGPQA-Signal and Information Processing:
+  R: 3.448250576133135
+  interval: 8
+SuperGPQA-Social Medicine and Health Management:
+  R: 1.8806203078842678
+  interval: 8
+SuperGPQA-Social and Folklore Studies:
+  R: 2.518601565285033
+  interval: 8
+SuperGPQA-Solar System Science:
+  R: 2.8496817664905616
+  interval: 8
+SuperGPQA-Solid Earth Geophysics:
+  R: 2.282492239165655
+  interval: 8
+SuperGPQA-Solid Mechanics:
+  R: 2.9671357250375783
+  interval: 8
+SuperGPQA-Solid State Physics:
+  R: 3.049422097593052
+  interval: 8
+SuperGPQA-Space physics:
+  R: 2.2515760370102504
+  interval: 8
+SuperGPQA-Special Education:
+  R: 1.4673131844327931
+  interval: 8
+SuperGPQA-Special Number Theory:
+  R: 2.492458274100206
+  interval: 8
+SuperGPQA-Sports Humanities and Sociology:
+  R: 2.1046475807624274
+  interval: 8
+SuperGPQA-Sports Science and Medicine:
+  R: 1.8810802961103688
+  interval: 8
+SuperGPQA-Statistical Mechanics:
+  R: 2.1443823681836855
+  interval: 8
+SuperGPQA-Stellar and Interstellar Evolution:
+  R: 2.1167808436763305
+  interval: 8
+SuperGPQA-Stochastic Processes:
+  R: 1.9055928036453633
+  interval: 8
+SuperGPQA-Structural Engineering:
+  R: 2.825447693345247
+  interval: 8
+SuperGPQA-Structural Geology:
+  R: 2.5161538166706165
+  interval: 8
+SuperGPQA-Subatomic and Atomic Physics:
+  R: 2.4937521952526827
+  interval: 8
+SuperGPQA-Surgery:
+  R: 2.968848983823657
+  interval: 8
+SuperGPQA-Systems Science:
+  R: 1.349267449944079
+  interval: 8
+SuperGPQA-Textile Chemistry and Dyeing Engineering:
+  R: 2.3368932327357848
+  interval: 8
+SuperGPQA-Textile Materials Science:
+  R: 2.0516644910889776
+  interval: 8
+SuperGPQA-Theoretical Fluid Mechanics:
+  R: 3.077459697431368
+  interval: 8
+SuperGPQA-Theoretical Mechanics:
+  R: 5.2980740038037615
+  interval: 8
+SuperGPQA-Theoretical Optics:
+  R: 2.926940353404195
+  interval: 8
+SuperGPQA-Theory of Curriculum and Instruction:
+  R: 2.0767647262161963
+  interval: 8
+SuperGPQA-Thermal Energy Engineering:
+  R: 2.2938135657905714
+  interval: 8
+SuperGPQA-Thermodynamics:
+  R: 3.899324822466704
+  interval: 8
+SuperGPQA-Thermodynamics and Statistical Physics:
+  R: 3.8387953313641874
+  interval: 1
+SuperGPQA-Tourism Management and Technological Economics Management:
+  R: 2.7734963438336777
+  interval: 8
+SuperGPQA-Traditional Chinese Health Preservation:
+  R: 2.4701276632219766
+  interval: 8
+SuperGPQA-Traditional Chinese Medicine Theory:
+  R: 2.0098103482135175
+  interval: 8
+SuperGPQA-Traditional Chinese Pharmacy:
+  R: 3.5256985760108934
+  interval: 8
+SuperGPQA-Traffic Information Engineering and Control:
+  R: 3.199538505603863
+  interval: 8
+SuperGPQA-Traffic Information Military Lo and Control:
+  R: 2.0
+  interval: 8
+SuperGPQA-Transportation Planning and Management:
+  R: 2.2292782279670984
+  interval: 8
+SuperGPQA-Underwater Acoustics:
+  R: 1.6467677873134274
+  interval: 8
+SuperGPQA-Urban Infrastructure Engineering:
+  R: 3.530306419352032
+  interval: 8
+SuperGPQA-Urban Planning and Design:
+  R: 2.5657136462361523
+  interval: 8
+SuperGPQA-Vehicle Operation Engineering:
+  R: 2.270582692529109
+  interval: 8
+SuperGPQA-Veterinary Medicine:
+  R: 2.2864596566612927
+  interval: 8
+SuperGPQA-Water conservancy and Hydropower Engineering:
+  R: 2.716893276524257
+  interval: 8
+SuperGPQA-Weapon Systems Science and Engineering:
+  R: 2.6319972601659596
+  interval: 8
+SuperGPQA-Western Economics:
+  R: 2.273001185373074
+  interval: 8
+SuperGPQA-Wood Science and Technology:
+  R: 3.73227575317088
+  interval: 8
+SuperGPQA-World History:
+  R: 2.6242567449547884
+  interval: 1
+SuperGPQA-Zoology:
+  R: 3.216551288843275
+  interval: 8

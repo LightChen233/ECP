@@ -1,0 +1,54 @@
+bert:
+  weight: 0.02
+  bias: 16.0
+roberta:
+  # weight: 0.5
+  # bias: 0.0
+  weight: 1.5015
+  bias: 0.0
+bge:
+  # weight: 0.
+  # bias: 0.
+  # weight: 0.0492
+  # bias: 1.98
+  # weight: 0.3
+  # bias: 5.001 # 3.2
+  # SCHEDULE 1
+  # weight: 0.1
+  # bias: 6.6
+  # weight: 0.2
+  # bias: 6.4995
+  # euclidean setting
+  # weight: 1.6
+  # bias: 5
+  # consine setting
+  # weight: 0.4
+  # bias: 5.5
+  # weight: 0.203
+  # bias: 4.95
+  # weight: 0.105
+  # bias: 4.95
+  # SETTING 1
+  # weight: 0.105
+  # bias: 4.95
+  # weight: 0.2
+  # bias: 4.95
+  weight: 0.5
+  bias: 5.0
+  # weight: 0.5
+  # bias: 4.8
+  # weight: 0.
+  # bias: 0.0
+skill:
+  # weight: 10.05
+  # bias: 0.028
+  # weight: 6.02405
+  # bias: 0.01999
+  # weight: 7.005
+  # bias: 0.00
+  # weight: 8.505
+  # bias: -0.1
+  weight: 10.
+  bias: -0.0
+  # weight: 8.505
+  # bias: -0.1
