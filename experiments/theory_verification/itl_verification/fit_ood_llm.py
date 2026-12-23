@@ -118,9 +118,9 @@ def main():
     # 输入输出路径
     parser.add_argument("--csv", default="experiments/theory_verification/itl_verification/merged_output.csv",
                         help="Path to merged CSV data")
-    parser.add_argument("--trained_dir", default="train_fit_out",
+    parser.add_argument("--trained_dir", default="results/train_fit_out",
                         help="Directory containing trained global parameters (run_summary.json)")
-    parser.add_argument("--outdir", default="fit_out",
+    parser.add_argument("--outdir", default="results/fit_out",
                         help="Output directory for OOD fitting results")
 
     # 数据集配置

@@ -23,7 +23,7 @@
 ```bash
 python experiments/theory_verification/itl_verification/train.py \
     --csv experiments/theory_verification/itl_verification/merged_output.csv \
-    --outdir train_fit_out \
+    --outdir results/train_fit_out \
     --train_frac 0.8 \
     --val_frac 0.1 \
     --test_frac 0.1 \
@@ -31,16 +31,16 @@ python experiments/theory_verification/itl_verification/train.py \
 ```
 
 **输出**:
-- `train_fit_out/run_summary.json` - 包含优化后的全局参数
-- `train_fit_out/tuning_results.csv` - 超参数调优结果
+- `results/train_fit_out/run_summary.json` - 包含优化后的全局参数
+- `results/train_fit_out/tuning_results.csv` - 超参数调优结果
 
 ### Step 2: 评估OOD LLM泛化 (OOD LLM)
 
 ```bash
-python experiments/theory_verification/itl_verification/fit_ood.py \
+python experiments/theory_verification/itl_verification/fit_ood_llm.py \
     --csv experiments/theory_verification/itl_verification/merged_output.csv \
-    --trained_dir train_fit_out \
-    --outdir fit_out_ood_llm \
+    --trained_dir results/train_fit_out \
+    --outdir results/fit_out_ood_llm \
     --train_frac 0.8 \
     --val_frac 0.1 \
     --test_frac 0.1 \
@@ -51,12 +51,12 @@ python experiments/theory_verification/itl_verification/fit_ood.py \
 ```
 
 **输出**:
-- `fit_out_ood_llm/ood_summary.json` - 包含:
+- `results/fit_out_ood_llm/ood_summary.json` - 包含:
   - 模型划分信息 (哪些模型用于train/valid/test)
   - 加载的全局参数
   - Valid和Test集的优化结果
   - 性能指标 (MSE, MAE, R²)
-- `fit_out_ood_llm/U_model_by_model.csv` - 每个OOD模型的优化后的U_model值
+- `results/fit_out_ood_llm/U_model_by_model.csv` - 每个OOD模型的优化后的U_model值
 
 ## 关键区别
 
@@ -156,8 +156,8 @@ model_idx,model_acc_col,split,U_model
 - `--acc_suffix`: 准确率列后缀 (默认: "_C")
 
 ### fit_ood.py 特有参数
-- `--trained_dir`: 预训练参数目录 (默认: "train_fit_out")
-- `--outdir`: 输出目录 (默认: "fit_out")
+- `--trained_dir`: 预训练参数目录 (默认: "results/train_fit_out")
+- `--outdir`: 输出目录 (默认: "results/fit_out")
 - `--loss`: 损失函数 (linear/soft_l1/huber)
 - `--f_scale`: Robust loss scale
 - `--ood_restarts`: 优化重启次数 (默认: 5)

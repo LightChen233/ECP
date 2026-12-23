@@ -87,7 +87,7 @@ pip install fastapi uvicorn openai pyyaml pandas numpy
 
 ```bash
 export OPENAI_API_KEY="sk-..."   # 全自动模式需要
-cd fit_out && uvicorn api:app --reload --port 8000
+cd product && uvicorn api:app --reload --port 8000
 ```
 
 打开 **http://localhost:8000/docs** 查看交互式文档。
@@ -225,7 +225,7 @@ P = (a · U_model + b · U_icl)² × d · R₀ / (c · R + d · R₀)²
 ## 文件结构
 
 ```
-fit_out/
+product/
 ├── api.py                          # API 主文件
 ├── README.md                       # 本文档
 ├── fit_params_by_model.csv         # 每模型拟合参数 (a, b, c, d)

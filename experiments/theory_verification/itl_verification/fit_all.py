@@ -98,7 +98,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", default="experiments/theory-verification/itl-verification/merged_output.csv",
                         help="Input table csv path")
-    parser.add_argument("--outdir", default="fit_out_global", help="Output directory")
+    parser.add_argument("--outdir", default="results/fit_out_global", help="Output directory")
 
     # 特征列名
     parser.add_argument("--col_u_icl", default="U_ICL")

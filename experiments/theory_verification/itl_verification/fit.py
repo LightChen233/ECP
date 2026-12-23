@@ -134,7 +134,7 @@ def fit_one_model(U_model, U_icl, Ritr_raw, R0_raw, y01,
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", default="experiments/theory-verification/itl-verification/merged_output.csv", help="Input table csv path")
-    parser.add_argument("--outdir", default="fit_out", help="Output directory")
+    parser.add_argument("--outdir", default="results/fit_out", help="Output directory")
 
     # 公式字段映射（按需改）
     parser.add_argument("--col_u_model", default="U_Model")

@@ -30,7 +30,7 @@ def main():
     parser = argparse.ArgumentParser()
 
     parser.add_argument("--csv", default="experiments/theory_verification/itl_verification/merged_output.csv")
-    parser.add_argument("--outdir", default="train_fit_out")
+    parser.add_argument("--outdir", default="results/train_fit_out")
 
     # split
     parser.add_argument("--task_col", default="task")

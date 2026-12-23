@@ -32,9 +32,9 @@ def main():
     # Input paths
     parser.add_argument("--csv", default="experiments/theory_verification/itl_verification/merged_output.csv",
                         help="Path to merged CSV data")
-    parser.add_argument("--outdir", default="baseline_out",
+    parser.add_argument("--outdir", default="results/baseline_out",
                         help="Output directory for baseline results")
-    parser.add_argument("--trained_dir", default="train_fit_out",
+    parser.add_argument("--trained_dir", default="results/train_fit_out",
                         help="Directory containing trained global parameters (to get bin_step/min_count)")
 
     # Dataset configuration

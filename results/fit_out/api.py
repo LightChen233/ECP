@@ -10,7 +10,7 @@ ECP Prediction API (Full Pipeline)
     4. ECP 公式: P = ((a·U_model + b·U_icl)² · d·R0) / ((c·R + d·R0)² + ε)
 
 启动:
-    cd fit_out && uvicorn api:app --reload --port 8000
+    cd results/fit_out && uvicorn api:app --reload --port 8000
 文档:
     http://localhost:8000/docs
 """
@@ -27,7 +27,7 @@ from openai import OpenAI
 app = FastAPI(title="ECP Prediction API", description="预测 LLM 推理准确率", version="2.0")
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(BASE)
+ROOT = os.path.dirname(os.path.dirname(BASE))
 
 # ── 加载配置 ──────────────────────────────────────────────
 

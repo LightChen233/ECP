@@ -1,6 +1,6 @@
 # fit_out — ECP 拟合与作图输出（当前版，2026-03）
 
-这里是 ECP 预测曲线的拟合/汇总与图，不是 API。API 与校准模型在 `../product/`，早期全局参数版在 `../fit_out_global/`。
+这里是 ECP 预测曲线的拟合/汇总与图，不是 API。API 与校准模型在 `../../product/`，早期全局参数版在 `../fit_out_global/`。
 
 ## 内容
 

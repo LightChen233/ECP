@@ -7,8 +7,9 @@ import warnings
 warnings.filterwarnings("ignore")
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+PAPER_ROOT = os.path.dirname(os.path.dirname(ROOT))
 # 确保能够导入上层模块
-sys.path.append(os.path.dirname(ROOT))
+sys.path.append(PAPER_ROOT)
 
 from experiments.theory_verification.itl_verification.model_utils import uniform_bin_stats
 from experiments.theory_verification.itl_verification.baseline_regression import (
@@ -38,8 +39,8 @@ def save_binned_curve(y_pred, y_true, save_path, bin_step=0.02, min_count=5):
 def main():
     seed = 42
     print("Loading data...")
-    csv_path = os.path.join(ROOT, "../experiments/theory_verification/itl_verification/merged_output.csv")
-    jsonl_path = os.path.join(ROOT, "../data/cleaned_all_data.jsonl")
+    csv_path = os.path.join(PAPER_ROOT, "experiments/theory_verification/itl_verification/merged_output.csv")
+    jsonl_path = os.path.join(PAPER_ROOT, "data/cleaned_all_data.jsonl")
 
     df = pd.read_csv(csv_path)
     id2text = load_question_texts(jsonl_path)
@@ -49,7 +50,7 @@ def main():
 
     flat_df = build_flat_dataset(df, id2text, acc_cols, model_dict, text_len_mode="word", group_size=2)
 
-    emb_cache = os.path.join(ROOT, "../experiments/theory_verification/itl_verification/cache/bert_embeddings.jsonl")
+    emb_cache = os.path.join(PAPER_ROOT, "experiments/theory_verification/itl_verification/cache/bert_embeddings.jsonl")
     id2emb = load_bert_embeddings(emb_cache)
 
     train_df, val_df, test_df = split_by_source(flat_df, 0.8, 0.1, seed)
