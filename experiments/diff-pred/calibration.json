@@ -1,0 +1,6 @@
+{
+  "a": 0.046417421748190545,
+  "b": -0.005495931054693941,
+  "scale": "0-1",
+  "formula": "pred_01 = pred_acc_percent / 100; calibrated_01 = np.clip(a * pred_01 + b, 0, 1)"
+}

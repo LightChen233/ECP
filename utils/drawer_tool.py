@@ -269,7 +269,7 @@ class PlotDrawerMultiTask():
         self.MAX_POWER = 2000
         self.response_list = None
         
-    def calculate_p_acc(self, response_list, power_calculator, enable_cot, correct_calculator):
+    def calculate_p_acc(self, response_list, power_calculator: PowerCalculator, enable_cot, correct_calculator):
         res_list = {}
         for idx in range(len(response_list)):
             res_dict = power_calculator.calculate_power(response_list, idx, enable_cot=enable_cot,return_dict=True)
@@ -411,8 +411,9 @@ class PlotDrawerMultiTask():
     
         # dict_p_list = {}
         middle_res = {}
-        key_list = [] # "SuperGPQA-" "BigGSM++", "GSM", "MMLU-Pro-math", "MMLU-Pro-chemistry",
-        ignore_list = ["BBH-b", "BBH-c", "BBH-d", "BBH-e", "BBH-f", "BBH-g", "BBH-h", "SuperGPQA-Patho", "SuperGPQA-Design", "SuperGPQA-Labor", "SuperGPQA-Sports", "SuperGPQA-Genetics", "MGSM", "HotpotQA", "BBH-logical_deduction_", "BBH-sports", "BBH-word_sorting", "BBH-web", "MMLU-sociology", "SuperGPQA-Traditional Chinese Pharmacy", "MMLU-moral_scenarios", "BBH-tracking_shuffled_objects", "BBH-ruin", "MMLU-miscellaneous", "MMLU-professional_psychology"] # "MMLU-Pro-physics", "BBH", "MMLU", "MGSM"
+        key_list = ["BigGSM++",] # "SuperGPQA-" "BigGSM++", "GSM", "MMLU-Pro-math", "MMLU-Pro-chemistry",
+        # ignore_list = ["BBH-b", "BBH-c", "BBH-d", "BBH-e", "BBH-f", "BBH-g", "BBH-h", "SuperGPQA-Patho", "SuperGPQA-Design", "SuperGPQA-Labor", "SuperGPQA-Sports", "SuperGPQA-Genetics", "MGSM", "HotpotQA", "BBH-logical_deduction_", "BBH-sports", "BBH-word_sorting", "BBH-web", "MMLU-sociology", "SuperGPQA-Traditional Chinese Pharmacy", "MMLU-moral_scenarios", "BBH-tracking_shuffled_objects", "BBH-ruin", "MMLU-miscellaneous", "MMLU-professional_psychology"] # "MMLU-Pro-physics", "BBH", "MMLU", "MGSM"
+        ignore_list = []
         fine_grain_res = {}
         res_data = {"acc": [], "p": [], "class": []}
         for key in path_dict:

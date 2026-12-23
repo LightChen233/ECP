@@ -1,0 +1,17 @@
+{
+  "features": [
+    "ecp_raw",
+    "ecp_sq",
+    "ecp_R",
+    "R",
+    "log_R",
+    "U_ICL",
+    "U_model",
+    "plan_r",
+    "calculate_r",
+    "local_r",
+    "entity_r"
+  ],
+  "type": "LogisticRegression_Unified",
+  "n_samples": 3633732
+}

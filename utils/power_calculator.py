@@ -14,7 +14,11 @@ class PowerCalculator():
     def __init__(self, U, R_E, U_W) -> None:
         self.U, self.R_E, self.U_W = U, R_E, U_W
     
-    def get_r(self, response_list, idx, enable_cot=True):
+    
+
+        
+
+    def get_r(self, response_list, idx, enable_cot=True, return_dict=False):
         input_data = response_list.data[idx]
         origin_eqs = [s for s in re.findall(r'<<(.*)?>>', input_data["origin"]["answer"])]
         
@@ -53,9 +57,14 @@ class PowerCalculator():
             input_data = response_list.data[idx]
         else:
             input_data = input_obj
-        R = self.get_r(response_list, idx, enable_cot=enable_cot)
-        if R == -1:
+        R_dict = self.get_r(response_list, idx, enable_cot=enable_cot, return_dict=return_dict)
+        
+        if R_dict == -1:
             return None
+        if return_dict:
+            R = R_dict["R"]
+        else:
+            R = R_dict
         origin_data = input_data["origin"]
         if "demo_list" in origin_data:
             U_2 = self.U_W * sum([x["flux"]-self.U_B if x["flux"] != 0 else 0 for x in origin_data["demo_list"]])
@@ -68,7 +77,7 @@ class PowerCalculator():
             P = (U_2 + self.U) * (U_2 + self.U) * self.R_E / ((self.R_E + R)*(self.R_E + R))
         
         if return_dict:
-            return {"P": P, "U_ICL": U_2, "U_Model": self.U, "R_CoT": R, "R_0": self.R_E}
+            return {"P": P, "U_ICL": U_2, "U_Model": self.U, "R_CoT": R, "R_0": self.R_E} | R_dict
         return P
 
 
@@ -143,18 +152,70 @@ class AutoPowerCalculator(PowerCalculator):
                  model_config=None,
                  represent_config=None) -> None:
         if model_config is None:
-            self.U = U_DICT[reason_model]
+            self.U = U_DICT.get(reason_model, 50)
         else:
-            self.U = model_config[reason_model]
+            self.U = model_config.get(reason_model, 50)
         self.R_E = 2.5
         if represent_config is None:
-            self.U_W = U_W_DICT[represent_model]
+            self.U_W = U_W_DICT.get(represent_model, 0.05)
             self.U_B = 0
         else:
-            self.U_W = represent_config[represent_model]["weight"]
-            self.U_B = represent_config[represent_model]["bias"]
+            self.U_W = represent_config.get(represent_model, {}).get("weight", 0.05)
+            self.U_B = represent_config.get(represent_model, {}).get("bias", 0)
         self.task_config = task_config
+    
+    def get_r_from_row(self, row, enable_cot=True, return_dict=False):
+        plan_num_mean, plan_num_std = 0, 7.0
+        # calculate_num_mean, calculate_num_std = 0, 12.5
+        calculate_num_mean, calculate_num_std = 0, 18
+        local_num_mean, local_num_std = 0, 10
+        entity_num_mean, entity_num_std = 1, 0.1
+
+        input_data = row
         
+        plan_num = input_data["origin"].get("plan_num", 0)
+        pred_str = row["pred"][-1]["content"][0]["text"]
+        if pred_str == "":
+            return -1
+        if plan_num == 0:
+            return -1
+        plan_r = abs(plan_num - plan_num_mean)/plan_num_std
+        calculate_num = input_data["origin"].get("calculate_num", 0)
+        calculate_r = abs(math.log(calculate_num) - calculate_num_mean)/ calculate_num_std if calculate_num != 0 else 0
+        # calculate_r = abs(calculate_num)/8e5 if calculate_num != 0 else 0
+        # if calculate_r != 0:
+        #     print(calculate_r)
+        # calculate_r = abs(math.log(calculate_num) - calculate_num_mean)/ calculate_num_std if calculate_num != 0 else 0
+        local_num = input_data["origin"].get("operation_num", 0)
+        
+        local_r = abs(local_num - local_num_mean) /local_num_std if local_num != 0 else 0
+        entity_num = input_data["origin"].get("entity_num", 1)
+        entity_r = abs(entity_num - entity_num_mean) /entity_num_std if entity_num != 0 else 0
+        task_name = "-".join(input_data["origin"]["id"].split("-")[:-2])
+        task_constant = self.task_config.get(task_name, 0)
+        if task_constant == 0:
+            task_name = input_data["origin"]["task"]
+            task_constant = self.task_config.get(task_name, 0)
+        if isinstance(task_constant, dict):
+            task_constant = task_constant["R"]
+        # if entity_r != 0:
+        #     print(plan_r, calculate_r, local_r, entity_r, task_constant)
+        if enable_cot:
+            R = plan_r + calculate_r  + local_r + entity_r + task_constant
+            # return task_constant
+        else:
+            R = (plan_r)*1.1 + calculate_r*1.5 + (local_r)*1.6 + entity_r + task_constant
+        if R < 1:
+            print(1)
+        if return_dict:
+            return {
+                "plan_r": plan_r,
+                "calculate_r": calculate_r,
+                "local_r": local_r,
+                "R": R
+            }
+        else:
+            return R
         
     def get_r(self, response_list, idx, enable_cot=True, return_dict=False):
         plan_num_mean, plan_num_std = 0, 7.0

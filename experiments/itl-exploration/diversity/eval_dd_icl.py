@@ -44,6 +44,7 @@ def main():
             "acc": middle_res[key]["C"],
             "key": "icl",
             "p": middle_res[key]["P"],
+            "icl": middle_res[key]["U_ICL"],
             "top": key.split("-")[-1],
             "temperature": key.split("-")[3],
         })

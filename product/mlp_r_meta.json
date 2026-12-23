@@ -1,0 +1,13 @@
+{
+  "features": [
+    "text_len",
+    "word_count",
+    "char_per_word",
+    "number_count",
+    "sentence_count",
+    "has_choices",
+    "newline_count",
+    "log_len"
+  ],
+  "type": "MLP(32)"
+}

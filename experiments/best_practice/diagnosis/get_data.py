@@ -1,0 +1,2 @@
+meoconxinhxan/Medical-Eval-HumanityLastExam
+gretelai/symptom_to_diagnosis

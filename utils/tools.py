@@ -41,9 +41,10 @@ def judge_in_list(input_str, match_list):
             return True
     return False
 
-def write_jsonl(save_path, save_object, mode="a"):
+def write_jsonl(save_path, save_object, mode="a", enable_tqdm=False):
     with open(save_path, mode, encoding="utf8") as f:
-        for obj in tqdm(save_object):
+        iterable = tqdm(save_object) if enable_tqdm else save_object
+        for obj in iterable:
             f.write(json.dumps(obj, ensure_ascii=False) + "\n")
 
 def evaluate_expression(expression):

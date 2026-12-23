@@ -1,0 +1,19 @@
+{
+  "features": [
+    "text_len",
+    "word_count",
+    "char_per_word",
+    "number_count",
+    "sentence_count",
+    "has_choices",
+    "newline_count",
+    "log_len"
+  ],
+  "r_targets": [
+    "R",
+    "plan_r",
+    "calculate_r",
+    "local_r"
+  ],
+  "u_target": "U_icl"
+}

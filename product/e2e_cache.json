@@ -1,0 +1,566 @@
+{
+ "BigGSM++-1174-test": {
+  "rubric": {
+   "query": "What is the distance from its origin?",
+   "context": "There is a airplane flying on the sky. The following is its roadmap: - The airplane traveled 538802 kilometers westward. - The airplane traveled 144702 kilometers eastward. - The airplane traveled 838394 kilometers eastward. - The airplane traveled 279205 kilometers eastward. - The airplane advanced eastwards, achieving a journey 1020 times longer than yesterday's. - The airplane traveled 396697 kilometers towards the east. - The airplane flew 445944 kilometers east. - The airplane traveled 580288 kilometers towards the east. - The airplane flew 45423 kilometers east. - The airplane flew 231558 kilometers in a westerly direction. - On its eastern course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane flew 158023 kilometers west. - Flying east, the airplane traveled 3 times the distance it had managed yesterday. - The airplane traveled 227839 kilometers towards the west. - The airplane flew 399814 kilometers east. - Flying east, the airplane traveled 3 times the distance it had managed yesterday. - The airplane traveled 830711 kilometers towards the east. - Flying east, the airplane traveled 2 times the distance it had managed yesterday. - The airplane flew 39845 kilometers west. - On its western course, the airplane exceeded yesterday's distance by a factor of 2. - The airplane traveled 115324 kilometers towards the west. - The airplane flew 81382 kilometers in a easterly direction. - The airplane flew 624360 kilometers in a westerly direction. - The airplane traveled 533550 kilometers westward. - The airplane traveled 148244 kilometers westward. - The airplane flew 561135 kilometers in a easterly direction. - The airplane flew 589355 kilometers east. - The airplane traveled 728035 kilometers westward. - Heading eastward, the airplane ventured 3 times further than it did yesterday. - The airplane flew 937981 kilometers in a easterly direction. - Flying west, the airplane traveled 3 times the distance it had managed yesterday. - The airplane flew 507032 kilometers east. - The airplane advanced eastwards, achieving a journey 1 times longer than yesterday's. - The airplane traveled 931206 kilometers westward. - The airplane flew 826310 kilometers in a westerly direction. - The airplane traveled 777455 kilometers eastward. - The airplane traveled 541926 kilometers towards the east. - The airplane flew 514852 kilometers in a westerly direction. - Flying west, the airplane traveled 1 times the distance it had managed yesterday. - On its eastern course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane traveled 88633 kilometers towards the west. - The airplane traveled 215335 kilometers eastward. - The airplane traveled 917934 kilometers eastward. - On its eastern course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane flew 69927 kilometers in a easterly direction. - On its western course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane flew 518641 kilometers in a easterly direction. - On its western course, the airplane exceeded yesterday's distance by a factor of 3. - The airplane flew 965147 kilometers east. - Flying east, the airplane traveled 1 times the distance it had managed yesterday. - The airplane advanced eastwards, achieving a journey 3 times longer than yesterday's. - The airplane traveled 30324 kilometers eastward. - The airplane flew 398719 kilometers in a westerly direction. - On its eastern course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane advanced westwards, achieving a journey 1 times longer than yesterday's. - The airplane flew 731785 kilometers in a easterly direction. - The airplane flew 262738 kilometers in a westerly direction. - The airplane flew 771475 kilometers in a easterly direction. - The airplane advanced westwards, achieving a journey 2 times longer than yesterday's. - The airplane advanced eastwards, achieving a journey 1 times longer than yesterday's. - The airplane traveled 821097 kilometers towards the west. - The airplane flew 655269 kilometers west. - The airplane traveled 655173 kilometers westward. - The airplane traveled 611864 kilometers towards the east. - The airplane traveled 142149 kilometers towards the east. - Heading eastward, the airplane ventured 2 times further than it did yesterday. - The airplane traveled west, covering a distance 2 times greater than the previous day's journey. - The airplane flew 398461 kilometers east. - The airplane traveled 987385 kilometers towards the west. - The airplane flew westward, covering a distance 3 times greater than that of the previous day. - The airplane traveled west, covering a distance 1 times greater than the previous day's journey. - The airplane flew 617451 kilometers east. - The airplane flew 126153 kilometers west. - The airplane traveled 119999 kilometers westward. - The airplane flew westward, covering a distance 2 times greater than that of the previous day. - The airplane flew 874505 kilometers east. - The airplane flew 803457 kilometers in a westerly direction. - The airplane traveled 741317 kilometers towards the east. - The airplane flew 16578 kilometers west. - The airplane flew 12155 kilometers west. - The airplane flew 933208 kilometers in a westerly direction. - On its western course, the airplane exceeded yesterday's distance by a factor of 3. - The airplane flew westward, covering a distance 2 times greater than that of the previous day. - The airplane traveled 756418 kilometers towards the west. - The airplane flew 68569 kilometers in a easterly direction. - The airplane traveled 800657 kilometers westward. - Heading westward, the airplane ventured 3 times further than it did yesterday. - On its western course, the airplane exceeded yesterday's distance by a factor of 3. - The airplane traveled 53206 kilometers towards the east. - The airplane flew eastward, covering a distance 1 times greater than that of the previous day. - The airplane advanced eastwards, achieving a journey 3 times longer than yesterday's. - The airplane advanced westwards, achieving a journey 2 times longer than yesterday's. - The airplane flew 658963 kilometers in a westerly direction. - The airplane traveled 328286 kilometers towards the east. - Flying west, the airplane traveled 2 times the distance it had managed yesterday. - The airplane traveled 183841 kilometers westward. - Heading westward, the airplane ventured 1 times further than it did yesterday. - The airplane traveled 342064 kilometers towards the west. - The airplane traveled 167781 kilometers eastward. - The airplane flew 468804 kilometers in a westerly direction. - The airplane flew 770085 kilometers west. - Flying east, the airplane traveled 1 times the distance it had managed yesterday. - On its western course, the airplane exceeded yesterday's distance by a factor of 1. - The airplane flew 804671 kilometers west. - The airplane traveled 201268 kilometers towards the east. - The airplane traveled 655730 kilometers eastward. - The airplane advanced westwards, achieving a journey 4 times longer than yesterday's. - Flying east, the airplane traveled 4 times the distance it had managed yesterday. - The airplane flew westward, covering a distance 3 times greater than that of the previous day. - The airplane flew 391401 kilometers west. - The airplane flew 227159 kilometers in a westerly direction. - The airplane flew 83877 kilometers west. - The airplane flew 492219 kilometers east. - On its eastern course, the airplane exceeded yesterday's distance by a factor of 1. - Flying west, the airplane traveled 3 times the distance it had managed yesterday. - Flying east, the airplane traveled 3 times the distance it had managed yesterday. - The airplane traveled 260805 kilometers towards the west. - The airplane traveled 7816 kilometers towards the east. - The airplane flew 415493 kilometers in a easterly direction. - The airplane traveled 400038 kilometers westward. - The airplane flew 655074 kilometers in a easterly direction. - Heading westward, the airplane ventured 1 times further than it did yesterday. - The airplane flew 453451 kilometers in a easterly direction. - Heading eastward, the airplane ventured 1 times further than it did yesterday. - The airplane traveled 631563 kilometers eastward. - The airplane flew 942586 kilometers in a westerly direction. - The airplane flew 465497 kilometers in a easterly direction.",
+   "plan_num": 2,
+   "calculate_num": 138,
+   "operation_num": 138,
+   "discipline": "arithmetic",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.7602644868254368
+ },
+ "MMLU-high_school_macroeconomics-342-test": {
+  "rubric": {
+   "query": "According to Classical economic analysis in the long run an increase in the money supply results in",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "macroeconomics",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "MMLU-Pro-math-8810-test": {
+  "rubric": {
+   "query": "Add 46,911 + 653,092",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 1,
+   "operation_num": 0,
+   "discipline": "arithmetic",
+   "knowledge_difficulty": 1.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Mechatronic Engineering-12963-test": {
+  "rubric": {
+   "query": "Explain how to perform A/D conversions on the Motorola 68HC11 microcontroller for single and multiple channels using the ADCTL register.",
+   "context": "The Motorola 68HC11 microcontroller has an internal analogue-to-digital converter powered up by writing to the OPTION register and then initiated by writing to the ADCTL register. To give four successive A/D conversions on a single channel, register ADCTL has written to it: and To give four conversions on four consecutive channels PE4, PE5, PE6 and PE7, register ADCTL has written to it: Ⅰ0000 0000 Ⅱ0000 0111 Ⅲ0001 0000 Ⅳ0001 0111",
+   "plan_num": 4,
+   "calculate_num": 0,
+   "operation_num": 8,
+   "discipline": "microcontroller programming",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 2.2603703558964785
+ },
+ "MMLU-high_school_macroeconomics-6-test": {
+  "rubric": {
+   "query": "Define allocative efficiency in economics.",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "economics",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 0.0
+ },
+ "MATH-Intermediate Algebra-2926-test": {
+  "rubric": {
+   "query": "What is the largest possible degree of q(x) so that the function has a horizontal asymptote?",
+   "context": "The function is a rational function with the denominator given as x^6 - 4x^5 + 3x^3 + x^2 - 1.",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "calculus",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 1.0195895218950202
+ },
+ "BBH-temporal_sequences-121-test": {
+  "rubric": {
+   "query": "Between what times could David have gone to the physics classroom?",
+   "context": "David woke up at 9am. Sean saw David fixing their computer at the electronic store from 9am to 11am. Thomas saw David walking towards the Statue of Liberty from 11am to 12pm. James saw David taking photos near the Leaning Tower of Pisa from 12pm to 8pm. The physics classroom was closed after 10pm.",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 4,
+   "discipline": "logic",
+   "knowledge_difficulty": 0.5
+  },
+  "u_icl": 1.685168260157137
+ },
+ "SuperGPQA-Geometry and Topology-14829-test": {
+  "rubric": {
+   "query": "Determine the conditions under which the closed orientable surface of genus $g$ is a covering space of the surface of genus $2$.",
+   "context": "Let $\u001b\text{ $\u001b\text{\u001bsigma}\u001b{}_{g}$ }\u001b{} be the closed orientable surface of genus $g$, which is a topological space characterized by having $g$ 'holes' or handles.",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "topology",
+   "knowledge_difficulty": 3.5
+  },
+  "u_icl": 1.7147248725508595
+ },
+ "PubMedQA_test-433-test": {
+  "rubric": {
+   "query": "Are laboratories reporting serum quantitative hCG results correctly?",
+   "context": "Human chorionic gonadotropin (hCG) is a heterodimeric glycoprotein hormone that exists in multiple forms. Immunoassays commonly used in clinical laboratories measure intact hCG, total beta hCG (intact hCG + hCG free beta-subunit), and/or hCG free beta-subunit. Measurement of serum concentrations of hCG is useful for confirmation and monitoring of pregnancy, diagnosis of trophoblastic diseases and monitoring of the efficacy of treatment, and prenatal screening. Correctly reporting results for the various forms of hCG is clinically important. We prepared samples by addition of intact hCG and hCG free beta-subunit to an essentially hCG-free human serum matrix. The samples were analyzed by participant laboratories using various immunoassay methods. We identified errors in participant reporting of intact hCG results as total beta hCG (9.3%; 22 of 235 laboratories) and total beta hCG as intact hCG (13.1%; 8 of 61 laboratories).",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "clinical laboratory science",
+   "knowledge_difficulty": 4.0
+  },
+  "u_icl": 1.8308353500810537
+ },
+ "SuperGPQA-Pathogen Biology-585-test": {
+  "rubric": {
+   "query": "Which of the human intestinal parasitic nematodes does not infest the small bowel?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "parasitology",
+   "knowledge_difficulty": 3.5
+  },
+  "u_icl": 0.0
+ },
+ "BigGSM++-1095-test": {
+  "rubric": {
+   "query": "What is the extent of its travel from the starting location?",
+   "context": "There is a ship sailing on the sea. The following is the ship's logbook: - The ship navigated 250828 kilometers eastward. - The ship traveled east, covering a distance 17528 times greater than the previous day's journey. - The ship traveled 738494 kilometers towards the west. - On its western course, the ship exceeded yesterday's distance by a factor of 2. - The ship sailed 338210 kilometers east. - The ship sailed 688785 kilometers west. - On its western course, the ship exceeded yesterday's distance by a factor of 1. - The ship navigated 775641 kilometers eastward. - On its western course, the ship exceeded yesterday's distance by a factor of 2. - The ship sailed 896516 kilometers east. - The ship traveled 133910 kilometers towards the west. - The ship journeyed 772436 kilometers in a westerly direction. - The ship journeyed 881756 kilometers in a easterly direction. - On its eastern course, the ship exceeded yesterday's distance by a factor of 1. - The ship sailed 738706 kilometers west. - The ship advanced westwards, achieving a journey 2 times longer than yesterday's. - The ship sailed 51211 kilometers west. - On its eastern course, the ship exceeded yesterday's distance by a factor of 1. - The ship navigated 669247 kilometers westward. - The ship traveled east, covering a distance 2 times greater than the previous day's journey. - The ship navigated 378929 kilometers westward. - The ship navigated 140183 kilometers eastward. - On its eastern course, the ship exceeded yesterday's distance by a factor of 2. - The ship navigated 765680 kilometers westward. - The ship sailed 962465 kilometers west. - The ship sailed 88959 kilometers west. - The ship sailed 655498 kilometers east. - The ship traveled 999817 kilometers towards the east. - The ship traveled 18765 kilometers towards the west. - The ship traveled 798074 kilometers towards the west. - The ship journeyed 468001 kilometers in a westerly direction. - The ship journeyed westward, covering a distance 2 times greater than that of the previous day. - The ship sailed 38255 kilometers east. - The ship sailed 819173 kilometers west. - The ship sailed 599222 kilometers east. - The ship sailed 716744 kilometers west. - The ship sailed 422401 kilometers west. - The ship journeyed 522757 kilometers in a westerly direction. - Navigating east, the ship traveled 1 times the distance it had managed yesterday. - The ship journeyed 120499 kilometers in a easterly direction. - Navigating east, the ship traveled 1 times the distance it had managed yesterday. - On its eastern course, the ship exceeded yesterday's distance by a factor of 2. - The ship navigated 797810 kilometers westward. - The ship traveled 21493 kilometers towards the west. - The ship traveled 593392 kilometers towards the west. - Navigating west, the ship traveled 2 times the distance it had managed yesterday. - The ship journeyed eastward, covering a distance 2 times greater than that of the previous day. - The ship sailed 384665 kilometers west. - The ship traveled 879796 kilometers towards the west. - The ship sailed 324334 kilometers west. - The ship traveled 851461 kilometers towards the west. - Heading westward, the ship ventured 2 times further than it did yesterday. - On its eastern course, the ship exceeded yesterday's distance by a factor of 2. - The ship traveled west, covering a distance 2 times greater than the previous day's journey. - The ship navigated 791587 kilometers eastward. - The ship advanced westwards, achieving a journey 1 times longer than yesterday's. - The ship journeyed westward, covering a distance 1 times greater than that of the previous day. - The ship journeyed 411306 kilometers in a easterly direction. - The ship sailed 829672 kilometers west. - The ship traveled 290089 kilometers towards the west. - The ship journeyed 94499 kilometers in a westerly direction. - Heading eastward, the ship ventured 1 times further than it did yesterday. - Navigating east, the ship traveled 1 times the distance it had managed yesterday. - The ship traveled 776905 kilometers towards the east. - The ship traveled 316155 kilometers towards the west. - The ship advanced eastwards, achieving a journey 2 times longer than yesterday's. - On its eastern course, the ship exceeded yesterday's distance by a factor of 2. - The ship traveled 767848 kilometers towards the west. - The ship traveled 36619 kilometers towards the east. - The ship navigated 934241 kilometers westward. - The ship journeyed 721068 kilometers in a easterly direction. - The ship journeyed 433873 kilometers in a easterly direction. - Navigating east, the ship traveled 2 times the distance it had managed yesterday. - The ship sailed 406902 kilometers west. - Navigating east, the ship traveled 2 times the distance it had managed yesterday. - Heading eastward, the ship ventured 2 times further than it did yesterday. - The ship journeyed 523462 kilometers in a easterly direction. - The ship sailed 351550 kilometers west. - The ship sailed 669300 kilometers east. - On its western course, the ship exceeded yesterday's distance by a factor of 2. - The ship traveled 395139 kilometers towards the west. - The ship journeyed eastward, covering a distance 2 times greater than that of the previous day. - The ship journeyed 613523 kilometers in a westerly direction. - The ship journeyed 224007 kilometers in a westerly direction. - The ship journeyed 798167 kilometers in a westerly direction. - The ship traveled 674170 kilometers towards the east. - The ship navigated 808588 kilometers eastward. - The ship traveled 875687 kilometers towards the east. - The ship navigated 574841 kilometers eastward. - The ship navigated 644628 kilometers eastward. - The ship traveled 108120 kilometers towards the east. - The ship journeyed 119410 kilometers in a easterly direction. - The ship navigated 631480 kilometers westward. - The ship journeyed 255699 kilometers in a westerly direction. - The ship traveled west, covering a distance 2 times greater than the previous day's journey. - The ship traveled 553805 kilometers towards the east. - The ship traveled 258617 kilometers towards the west. - The ship traveled 985115 kilometers towards the west. - The ship sailed 217730 kilometers east. - The ship navigated 345172 kilometers westward. - The ship sailed 272614 kilometers west. - The ship journeyed 825767 kilometers in a westerly direction. - The ship advanced eastwards, achieving a journey 1 times longer than yesterday's. - The ship navigated 872437 kilometers eastward. - The ship sailed 855573 kilometers west. - The ship journeyed 898559 kilometers in a westerly direction. - The ship journeyed eastward, covering a distance 2 times greater than that of the previous day. - The ship sailed 43077 kilometers west. - The ship navigated 32650 kilometers westward. - The ship journeyed eastward, covering a distance 2 times greater than that of the previous day. - The ship navigated 850858 kilometers eastward. - The ship traveled 833336 kilometers towards the west. - The ship traveled east, covering a distance 2 times greater than the previous day's journey. - The ship journeyed westward, covering a distance 2 times greater than that of the previous day. - The ship journeyed 834237 kilometers in a easterly direction. - The ship traveled 374695 kilometers towards the east. - The ship navigated 6986 kilometers eastward. - The ship journeyed 90601 kilometers in a westerly direction. - The ship traveled 125982 kilometers towards the west. - The ship traveled 583311 kilometers towards the west. - The ship navigated 447644 kilometers westward. - The ship sailed 35192 kilometers west. - The ship sailed 521530 kilometers east. - The ship sailed 417231 kilometers east. - The ship traveled 65245 kilometers towards the west. - The ship journeyed 288536 kilometers in a westerly direction. - The ship traveled 809088 kilometers towards the west. - The ship navigated 765843 kilometers westward. - The ship traveled 648313 kilometers towards the east. - The ship traveled 638329 kilometers towards the east. - On its western course, the ship exceeded yesterday's distance by a factor of 2. - The ship journeyed 435578 kilometers in a easterly direction. - The ship traveled 942268 kilometers towards the west. - Heading eastward, the ship ventured 1 times further than it did yesterday. - The ship navigated 984915 kilometers eastward. - The ship advanced westwards, achieving a journey 2 times longer than yesterday's. - The ship journeyed 998805 kilometers in a westerly direction. - The ship traveled 983153 kilometers towards the east. - The ship journeyed 215448 kilometers in a westerly direction. - The ship sailed 492110 kilometers west. - On its western course, the ship exceeded yesterday's distance by a factor of 1. - Heading westward, the ship ventured 2 times further than it did yesterday.",
+   "plan_num": 3,
+   "calculate_num": 309,
+   "operation_num": 152,
+   "discipline": "arithmetic",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 1.2365167577011056
+ },
+ "MMLU-professional_psychology-513-test": {
+  "rubric": {
+   "query": "According to Moscovici (1985), group members espousing the minority position are most likely to change the opinion of the majority when:",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "social psychology",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "MedMCQA_validation-1527-test": {
+  "rubric": {
+   "query": "Infant mortality rate?",
+   "context": "In a village of 20,000 population 456 bihs occurred in april, 56 showed no signs of life at bih, 56 died before 28 days of life, 34 died between 28 days- 1 year, 500 was total number of deaths in that year.",
+   "plan_num": 4,
+   "calculate_num": 3,
+   "operation_num": 1,
+   "discipline": "epidemiology",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 1.2264546594955539
+ },
+ "SuperGPQA-Traditional Chinese Medicine Theory-13484-test": {
+  "rubric": {
+   "query": "The appropriate formula to use is",
+   "context": "An elderly woman has dry skin, often itchy, with frequent skin flaking and bleeding from scratching. She also experiences pallor, dizziness, blurred vision, insomnia, frequent dreams, and palpitations. Her tongue is pale, with a white coating, and her pulse is fine and weak.",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "traditional Chinese medicine",
+   "knowledge_difficulty": 4.5
+  },
+  "u_icl": 0.17005353665142056
+ },
+ "PubMedQA_test-639-test": {
+  "rubric": {
+   "query": "Juvenile ankylosing spondylitis--is it the same disease as adult ankylosing spondylitis?",
+   "context": "Juvenile and adult forms of ankylosing spondylitis (AS) have been shown to have different clinical presentation and outcome in Caucasians. We did this retrospective analysis to see if similar differences exist in the Indian population. Case records of 210 Indian patients diagnosed with AS according to modified New York criteria were reviewed. Data were collected regarding age of onset, clinical features, drug treatment, and outcome at last follow-up. Patients with onset before 17 years of age were classified as having juvenile AS (JAS) and the rest with adult AS (AAS). There were 150 patients with AAS and 60 with JAS. The latter had higher male preponderance, more frequent onset with peripheral arthritis, and greater involvement of hip and knee joints. Valvular dysfunction was seen only in patients with JAS.",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 2,
+   "discipline": "clinical knowledge",
+   "knowledge_difficulty": 3.5
+  },
+  "u_icl": 1.9242993838200573
+ },
+ "MMLU-Pro-engineering-11456-test": {
+  "rubric": {
+   "query": "(i) Calculate: (a) The breakdown slip,s_b (b) The locked-rotor reactance (the standstill reactance) (c) The rotor frequency at the maximum torque point. (ii) Determine (a) The added rotor resistance (b) The rotor power factor which will produce the same starting torque (twice the rated torque) as with the rotor short-circuited (c) The starting current.",
+   "context": "An eight-pole, 60 Hz SCIM is deliberately loaded to a point where pull-out or stalling will occur. The rotor resistance per phase is 0.3 ohm, and the motor stalls at 650 rpm. The induced voltage per phase in the rotor of the induction motor is 112 V.",
+   "plan_num": 5,
+   "calculate_num": 20,
+   "operation_num": 15,
+   "discipline": "electrical engineering",
+   "knowledge_difficulty": 4.0
+  },
+  "u_icl": 1.4842189618440405
+ },
+ "MedProbing-Forensic Medicine-408-test": {
+  "rubric": {
+   "query": "What is the study of postmortem processes of a dead body and their interpretation?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "forensic pathology",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "BBH-boolean_expressions-218-test": {
+  "rubric": {
+   "query": "not not not ( False ) and False is",
+   "context": "",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 5,
+   "discipline": "boolean expressions",
+   "knowledge_difficulty": 1.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Materials Physics and Chemistry-17540-test": {
+  "rubric": {
+   "query": "To which category of metal materials does pure iron belong?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "materials science",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.0
+ },
+ "MMLU-Pro-math-8610-test": {
+  "rubric": {
+   "query": "Solve the equation 6.73 = z over 7.74. Check your answer.",
+   "context": "",
+   "plan_num": 2,
+   "calculate_num": 2,
+   "operation_num": 0,
+   "discipline": "algebra",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Power Electronics and Electrical Drives-1063-test": {
+  "rubric": {
+   "query": "calculate the rated slip $S_{\text{N}}$ of a three-phase asynchronous motor with rated frequency $f_{\text{N}}=50 \text{ Hz}$ and rated speed $n_{\text{N}}=960 \text{ r/min}$.",
+   "context": "",
+   "plan_num": 3,
+   "calculate_num": 5,
+   "operation_num": 1,
+   "discipline": "electrical engineering",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 0.0
+ },
+ "HotpotQA-311-test": {
+  "rubric": {
+   "query": "How many small-box format stores are there for one of Newell Brands' brand that sells scented candles, candleholders, accessories, and dinnerware?",
+   "context": "",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "business analysis",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 0.0
+ },
+ "BBH-disambiguation_qa-194-test": {
+  "rubric": {
+   "query": "Explain the antecedent of the pronoun 'his' in the sentence: 'The manager asked the employee to not forget his car.'",
+   "context": "Options: (A) It was the manager's car (B) It was the employee's car (C) Ambiguous",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "linguistics",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 1.3720171169077153
+ },
+ "MMLU-professional_law-140-test": {
+  "rubric": {
+   "query": "In which of the following situations does the best evidence rule generally not apply?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "criminal law",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Power Machinery and Engineering-5059-test": {
+  "rubric": {
+   "query": "Find the time required from the start of braking to $\u0003\frac{\u0001\text{\u0000$\u0002\u0000_\u00000}}{\u0002\u00003}$.",
+   "context": "The moment of inertia of a flywheel is $J$, and at $t=0$, its angular velocity is $\u0002_\u00000$. Thereafter, the flywheel undergoes a braking process. The magnitude of the resistance torque $M$ is proportional to the square of the angular velocity $\u0002$, with a proportionality coefficient $K > 0$.",
+   "plan_num": 4,
+   "calculate_num": 2,
+   "operation_num": 2,
+   "discipline": "mechanics",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 1.1015258720881358
+ },
+ "MATH-Intermediate Algebra-2157-test": {
+  "rubric": {
+   "query": "Which is the graph of $y = -f(-x)$? Enter the letter corresponding to the graph.",
+   "context": "The graph of $y = f(x)$ is plotted using the piecewise function:\n- For $x \\in [-3, 0]$, $y = -2 - x$ (linear decreasing)\n- For $x \\in [0, 2]$, $y = \\sqrt{4 - (x - 2)^2} - 2$ (semi-circle)\n- For $x \\in [2, 3]$, $y = 2(x - 2)$ (linear increasing)\nGraphs labeled A, B, C, D, and E represent transformations of $y = f(x)$.",
+   "plan_num": 3,
+   "calculate_num": 0,
+   "operation_num": 3,
+   "discipline": "algebra",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 1.8846874724839482
+ },
+ "BBH-tracking_shuffled_objects_three_objects-130-test": {
+  "rubric": {
+   "query": "At the end of the event, Bob has the",
+   "context": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a blue present, and Claire has a brown present. As the event progresses, pairs of people swap gifts. First, Claire and Alice swap their gifts. Then, Bob and Alice swap their gifts. Finally, Alice and Claire swap their gifts.",
+   "plan_num": 3,
+   "calculate_num": 0,
+   "operation_num": 3,
+   "discipline": "logic",
+   "knowledge_difficulty": 1.0
+  },
+  "u_icl": 1.0263413370394396
+ },
+ "MMLU-Pro-math-8560-test": {
+  "rubric": {
+   "query": "Determine the multiplicity of the root ξ = 1, of the polynomial P(x) = x^5 - 2x^4 + 4x^3 - x^2 - 7x + 5 = 0 using synthetic division. What is P'(2) + P''(2)?",
+   "context": "",
+   "plan_num": 3,
+   "calculate_num": 50,
+   "operation_num": 5,
+   "discipline": "calculus",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "MedMCQA_validation-2465-test": {
+  "rubric": {
+   "query": "Which intravenous agent is used for a patient suffering from dehydration secondary to diarrhea?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "clinical knowledge",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "MedMCQA_validation-345-test": {
+  "rubric": {
+   "query": "What will be the oxygen carrying capacity of an 18-year-old patient with a hemoglobin of 14 g/dL?",
+   "context": "",
+   "plan_num": 3,
+   "calculate_num": 4,
+   "operation_num": 1,
+   "discipline": "physiology",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "BBH-movie_recommendation-136-test": {
+  "rubric": {
+   "query": "Find a movie similar to Apollo 13, Jurassic Park, The Silence of the Lambs, Forrest Gump",
+   "context": "Options:\n(A) Somewhere\n(B) Batman\n(C) The Hot Chick\n(D) The Apartment",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 4,
+   "discipline": "film studies",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.8755104595520717
+ },
+ "MMLU-moral_disputes-241-test": {
+  "rubric": {
+   "query": "According to Marquis, abortion is",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "ethics",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Power Systems and Automation-11576-test": {
+  "rubric": {
+   "query": "What is the voltage on each component in the RLC series circuit with given R, L, C, and AC voltage parameters?",
+   "context": "An RLC series circuit is known to have R = 5.00 Ω, L = 636 mH, and C = 159 µF. An AC voltage of U = 311 V, 50.0 Hz is applied across it.",
+   "plan_num": 5,
+   "calculate_num": 25,
+   "operation_num": 3,
+   "discipline": "electrical engineering",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 2.004508588042279
+ },
+ "SuperGPQA-Transportation Planning and Management-2246-test": {
+  "rubric": {
+   "query": "What are the characteristics of cargo transport?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "logistics",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.0
+ },
+ "MMLU-high_school_government_and_politics-13-test": {
+  "rubric": {
+   "query": "Which of the following statements about voting patterns is NOT true?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 5,
+   "discipline": "political science",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Fuzzy Mathematics-25384-test": {
+  "rubric": {
+   "query": "What is the membership degree of the linguistic variable corresponding to the volume of stock market transactions?",
+   "context": "",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "fuzzy logic",
+   "knowledge_difficulty": 4.0
+  },
+  "u_icl": 0.0
+ },
+ "BBH-sports_understanding-125-test": {
+  "rubric": {
+   "query": "Is the following sentence plausible? \"John Carlson entered the attacking zone in the Stanley Cup.\"",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "linguistics",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 0.0
+ },
+ "MMLU-virology-148-test": {
+  "rubric": {
+   "query": "What is the genetic structure of rotavirus?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "virology",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Imaging and Nuclear Medicine-7205-test": {
+  "rubric": {
+   "query": "Which of the following is the next best step in the diagnostic evaluation of this patient with a newly discovered 7 mm pulmonary nodule?",
+   "context": "A 40-year-old man presents to the physician for a pre-employment medical check-up. He has no symptoms and his past medical history is insignificant. He is a non-smoker. His temperature is 36.9°C (98.4°F), the heart rate is 76/min, the blood pressure is 124/82 mm Hg, and the respiratory rate is 16/min. His general and systemic examination does not reveal any abnormality. Laboratory evaluation is completely normal; however, his chest radiogram shows a single irregularly shaped nodule in the upper lobe of his right lung. The nodule has circumscribed margins and appears to be surrounded by normally aerated lung parenchyma. The nodule is approx. 7 mm (0.28 in) in diameter. The pattern of calcification is nonspecific and there are no signs of atelectasis or pneumonitis. The physician compares the radiogram with another radiogram which was obtained 5 years back. However, there was no pulmonary nodule in the previous radiogram. No other radiograms are available for comparison.",
+   "plan_num": 5,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "clinical knowledge",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 1.5984169589319503
+ },
+ "SuperGPQA-Instrument Science and Technology-18576-test": {
+  "rubric": {
+   "query": "How many times is the sensitivity of the full-bridge connection method compared to the half-bridge single-arm connection method?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "electrical engineering",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "MMLU-Pro-business-180-test": {
+  "rubric": {
+   "query": "How much should each of the monthly payments be to pay off the bicycle in six months with a 10% per year finance charge?",
+   "context": "A bicycle selling for $82 can be purchased on the installment plan with no down-payment, but a 10% per year finance charge.",
+   "plan_num": 3,
+   "calculate_num": 8,
+   "operation_num": 6,
+   "discipline": "consumer mathematics",
+   "knowledge_difficulty": 2.0
+  },
+  "u_icl": 1.9398534972997348
+ },
+ "MMLU-professional_law-47-test": {
+  "rubric": {
+   "query": "The interest of the state in the tract would be best described as a (an)",
+   "context": "A famous environmentalist was the owner of a large tract of virgin forest. The environmentalist conveyed the tract \"to the people of the state in fee simple; provided, however, that if any portion of said tract shall ever be used or developed for any commercial purpose or otherwise converted from its natural state (with exception for recreational, scientific, or educational purposes), then the grantor or his successors in interest may re-enter as of the grantor's former estate.\"",
+   "plan_num": 3,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "property law",
+   "knowledge_difficulty": 3.5
+  },
+  "u_icl": 1.1199168725159603
+ },
+ "BBH-geometric_shapes-209-test": {
+  "rubric": {
+   "query": "What shape does the SVG path element <path d=\"M 35.02,5.69 L 27.03,22.01 M 27.03,22.01 L 25.13,37.49 L 39.29,41.12 M 39.29,41.12 L 52.79,37.71 L 35.02,5.69\"/> draw?",
+   "context": "",
+   "plan_num": 3,
+   "calculate_num": 0,
+   "operation_num": 5,
+   "discipline": "graphics programming",
+   "knowledge_difficulty": 2.5
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Political Economy-20083-test": {
+  "rubric": {
+   "query": "What are the research methods of Marxist political economy?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 0,
+   "discipline": "political economy",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Manufacturing Automation-21916-test": {
+  "rubric": {
+   "query": "What determines the point of force application when simplifying the actual shaft and bearing assembly into a mechanical model?",
+   "context": "",
+   "plan_num": 2,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "mechanical engineering",
+   "knowledge_difficulty": 3.5
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Russian Language and Literature-11223-test": {
+  "rubric": {
+   "query": "Who was the first to openly criticize the cruelty of the landowning class and speak up for the peasants in Russian literature?",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "Russian literature",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ },
+ "SuperGPQA-Botany-24016-test": {
+  "rubric": {
+   "query": "An ovule in which the shank, hinge, and hole are in a straight line is called a ( ).",
+   "context": "",
+   "plan_num": 1,
+   "calculate_num": 0,
+   "operation_num": 1,
+   "discipline": "botany",
+   "knowledge_difficulty": 3.0
+  },
+  "u_icl": 0.0
+ }
+}

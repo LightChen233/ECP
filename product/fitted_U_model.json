@@ -1,0 +1,72 @@
+{
+  "claude-sonnet-4-20250514": {
+    "U_model": 1.083,
+    "mean_acc": 0.3605,
+    "n": 66727,
+    "brier": 0.2107,
+    "r_pb": 0.3156
+  },
+  "deepseek-r1-250120": {
+    "U_model": 1.5671,
+    "mean_acc": 0.6714,
+    "n": 44208,
+    "brier": 0.1904,
+    "r_pb": 0.3709
+  },
+  "deepseek-v3.1": {
+    "U_model": 0.9587,
+    "mean_acc": 0.3098,
+    "n": 62545,
+    "brier": 0.1996,
+    "r_pb": 0.2739
+  },
+  "gemini-1.5-flash": {
+    "U_model": 1.3088,
+    "mean_acc": 0.4683,
+    "n": 66540,
+    "brier": 0.2165,
+    "r_pb": 0.3904
+  },
+  "gemini-2.0-flash": {
+    "U_model": 1.4616,
+    "mean_acc": 0.5597,
+    "n": 66540,
+    "brier": 0.2138,
+    "r_pb": 0.3751
+  },
+  "gpt-3.5-turbo": {
+    "U_model": 1.1132,
+    "mean_acc": 0.3685,
+    "n": 65862,
+    "brier": 0.2082,
+    "r_pb": 0.3597
+  },
+  "gpt-4o-mini": {
+    "U_model": 1.3623,
+    "mean_acc": 0.4951,
+    "n": 66137,
+    "brier": 0.2125,
+    "r_pb": 0.4201
+  },
+  "gpt-4o": {
+    "U_model": 1.4888,
+    "mean_acc": 0.5699,
+    "n": 66230,
+    "brier": 0.2043,
+    "r_pb": 0.4308
+  },
+  "qwen2.5-32b-instruct": {
+    "U_model": 1.1246,
+    "mean_acc": 0.405,
+    "n": 50500,
+    "brier": 0.224,
+    "r_pb": 0.2728
+  },
+  "qwen3-32b": {
+    "U_model": 1.1274,
+    "mean_acc": 0.4068,
+    "n": 50333,
+    "brier": 0.2243,
+    "r_pb": 0.2737
+  }
+}

@@ -28,6 +28,8 @@ class RequestOutput:
         for i, temp in enumerate(read_jsonl(load_path)):
             if auto_index:
                 temp["id"] = str(i)
+            if temp["index"] not in origin_data_dict.keys() and temp["origin"].get("id", "") in origin_data_dict.keys():
+                temp["index"] = temp['origin']["id"]
             if temp["index"] in origin_data_dict.keys():
                 temp_data = deepcopy(origin_data_dict[temp["index"]])
                 if "demo_list" in temp["origin"]:
@@ -585,6 +587,7 @@ async def consumer(queue,
                 **model_config
             )
             if return_origin:
+                del item["text"]
                 append_to_jsonl({"index": item["index"], "pred": result, "origin": item}, save_path)
             else:
                 append_to_jsonl({"index": item["index"], "pred": result}, save_path)
